@@ -57,8 +57,6 @@ function resetAfkTimer(player) {
 world.beforeEvents.playerLeave.subscribe(event => {
     const player = event.player;
     lastRotations.delete(event.player.id);
-    system.run(() => {
-        player.removeTag("afk");
-        player.setDynamicProperty("rsp:afkTimer", 0);
-    })
+    player.removeTag("afk");
+    player.setDynamicProperty("rsp:afkTimer", 0);
 })

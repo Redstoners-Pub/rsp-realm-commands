@@ -5,7 +5,8 @@
       "identifier": "minecraft:minecart",
       "is_experimental": false,
       "is_summonable": true,
-      "is_spawnable": false
+      "is_spawnable": false,
+      "spawn_category": "misc"
     },
     "components": {
       "minecraft:collision_box": {
@@ -37,32 +38,31 @@
         "presets": [
           {
             "filters": {
-              "any_of": [
+              "test": "has_tag",
+              "subject": "other",
+              "value": "rsp:no_entity_push"
+            },
+            "push_mode": "none"
+          },
+          {
+            "filters": {
+              "all_of": [
                 {
-                  "all_of": [
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "sulfur_cube"
-                    },
-                    {
-                      "test": "enum_property",
-                      "subject": "other",
-                      "domain": "minecraft:sulfur_cube_archetype",
-                      "operator": "not",
-                      "value": "none"
-                    },
-                    {
-                      "test": "is_controlling_passenger_family",
-                      "subject": "self",
-                      "value": "player"
-                    }
-                  ]
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "sulfur_cube"
                 },
                 {
-                  "test": "has_tag",
+                  "test": "enum_property",
                   "subject": "other",
-                  "value": "rsp:no_entity_push"
+                  "domain": "minecraft:sulfur_cube_archetype",
+                  "operator": "not",
+                  "value": "none"
+                },
+                {
+                  "test": "is_controlling_passenger_family",
+                  "subject": "self",
+                  "value": "player"
                 }
               ]
             },
@@ -79,9 +79,6 @@
       },
       "minecraft:pushable_by_block": {},
       "minecraft:rail_movement": {},
-      "minecraft:rail_sensor": {
-        "eject_on_activate": true
-      },
       "minecraft:rideable": {
         "interact_text": "action.interact.ride.minecart",
         "pull_in_entities": true,

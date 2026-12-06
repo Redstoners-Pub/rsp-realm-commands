@@ -32,14 +32,6 @@ world.beforeEvents.playerInteractWithBlock.subscribe(e => {
     }
     reject(e,e.block.location,e.block.dimension.id,"interact",e.itemStack ? undefined : e.block.typeId);
 });
-if (world.beforeEvents.entityItemDrop) {
-    world.beforeEvents.entityItemDrop.subscribe(e => {
-        if (e.entity?.typeId !== "minecraft:player") return;
-        if (!canHandleItem(e.entity,e.entity.location,e.entity.dimension.id,"item-drop")) e.cancel = true;
-    });
-} else {
-    console.warn("[Plots] Cancellable entityItemDrop unavailable; item-drop flag inactive.");
-}
 world.beforeEvents.playerInteractWithEntity.subscribe(e => reject(e, e.target.location, e.target.dimension.id, "interact"));
 world.afterEvents.playerLeave.subscribe(e => notices.delete(e.playerId));
 system.runInterval(() => {
