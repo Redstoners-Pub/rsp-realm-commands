@@ -47,7 +47,11 @@
             "shake_time": 0
           }
         },
-        "offset": [0, -0.1, 0],
+        "offset": [
+          0,
+          -0.1,
+          0
+        ],
         "power": 4,
         "should_bounce": "if_no_damage_dealt",
         "stop_on_hurt": true,
@@ -55,7 +59,21 @@
         "uncertainty_multiplier": 0,
         "isolated_physics": false
       },
-      "minecraft:pushable_by_entity": {},
+      "minecraft:pushable_by_entity": {
+        "presets": [
+          {
+            "filters": {
+              "test": "has_tag",
+              "subject": "other",
+              "value": "rsp:no_entity_push"
+            },
+            "push_mode": "none"
+          },
+          {
+            "push_mode": "default"
+          }
+        ]
+      },
       "minecraft:pushable_by_block": {}
     }
   }

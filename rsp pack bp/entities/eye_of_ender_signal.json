@@ -1,0 +1,43 @@
+{
+  "format_version": "1.26.30",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "minecraft:eye_of_ender_signal",
+      "is_experimental": false,
+      "is_summonable": false,
+      "is_spawnable": false,
+      "spawn_category": "misc"
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "height": 0.25,
+        "width": 0.25
+      },
+      "minecraft:conditional_bandwidth_optimization": {
+        "default_values": {
+          "max_dropped_ticks": 10,
+          "max_optimized_distance": 80.0,
+          "use_motion_prediction_hints": true
+        }
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable_by_entity": {
+        "presets": [
+          {
+            "filters": {
+              "test": "has_tag",
+              "subject": "other",
+              "value": "rsp:no_entity_push"
+            },
+            "push_mode": "none"
+          },
+          {
+            "push_mode": "default"
+          }
+        ]
+      },
+      "minecraft:pushable_by_block": {}
+    },
+    "events": null
+  }
+}
