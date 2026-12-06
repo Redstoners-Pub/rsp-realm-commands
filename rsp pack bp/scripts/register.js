@@ -57,12 +57,17 @@ system.beforeEvents.startup.subscribe((event) => {
     ]);
     registry.registerEnum("rsp:input_mode", [
         "wireless",
-        "cooldown"
+        "cooldown",
+        "access"
     ]);
 
     registry.registerEnum("rsp:input_edge", [
         "rising",
-        "falling"
+        "falling",
+        "private",
+        "trusted",
+        "members",
+        "everyone"
     ]);
     registry.registerEnum("rsp:developer_action", [
         "add",

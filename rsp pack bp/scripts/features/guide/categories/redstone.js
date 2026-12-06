@@ -11,7 +11,10 @@ registerGuideCategory({
             "lines": [
                 "rsp.guide.redstone.wireless.line1",
                 "rsp.guide.redstone.wireless.line2",
-                "rsp.guide.redstone.wireless.line3"
+                "rsp.guide.redstone.wireless.line3",
+                "rsp.guide.redstone.wireless.line4",
+                "rsp.guide.redstone.wireless.line5",
+                "rsp.guide.redstone.wireless.line6"
             ]
         },
         {

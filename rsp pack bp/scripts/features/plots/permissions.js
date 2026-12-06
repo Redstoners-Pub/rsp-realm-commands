@@ -58,3 +58,25 @@ export function canHandleItem(player, location, dimensionId, flag) {
     if (role === "member" && (plot.group.owner_id === null || world.getAllPlayers().some(p=>p.name===registry.getOwnerName(plot.group.owner_id)))) return true;
     return getFlag(plot.group,flag) === true;
 }
+
+
+export function wirelessPlot(player, location, dimensionId) {
+    if (dimensionId !== PLOT_CONFIG.dimension) return null;
+    if (!registry.isPlotRegistryReady()) return undefined;
+    const plot = registry.getPlotAt(location, dimensionId);
+    return plot.type === "plot" && plot.cell?.generated ? plot.group : undefined;
+}
+
+export function canUseWireless(player, location, dimensionId, link) {
+    const group = wirelessPlot(player, location, dimensionId);
+    if (group === undefined) return false;
+    if (group === null) return link.group === null && link.creator === player.id && link.access === "private";
+    if (link.group !== group.id || link.owner !== group.owner_id) return false;
+    const role = roleFor(player, group);
+    if (role === "denied") return false;
+    if (link.creator === player.id && canBuild(player, location, dimensionId)) return true;
+    if (link.access === "private") return false;
+    if (link.access === "everyone") return true;
+    if (role === "owner" || role === "trusted") return true;
+    return link.access === "members" && role === "member" && canBuild(player, location, dimensionId);
+}

@@ -1,6 +1,14 @@
 import { world, system, Player, EntityComponentTypes } from "@minecraft/server";
 import {failure, success} from "../utils/helper_functions";
 
+import { canBuild, wirelessPlot, canUseWireless } from "../features/plots/permissions.js";
+
+const ACCESS = "rsp:wireless_access";
+const LEVELS = ["private", "trusted", "members", "everyone"];
+function readAccess(item) {
+    try { return JSON.parse(item.getDynamicProperty(ACCESS)); } catch { return undefined; }
+}
+function message(player, key) { player.sendMessage({ translate: key }); }
 const LINK = "rsp:wireless_input";
 const DIMENSION = "rsp:wireless_dimension";
 const STORAGE = "rsp:input_block_cooldowns";
@@ -53,6 +61,7 @@ function deleteRecord(key) {
     if (records[key]) { delete records[key]; saveRecords(); }
 }
 function clearItemLink(item) {
+    item.setDynamicProperty(ACCESS, undefined);
     item.setDynamicProperty(LINK, undefined);
     item.setDynamicProperty(DIMENSION, undefined);
     // Remove old item-based cooldown properties from previous versions.
@@ -88,14 +97,38 @@ export function handleInputCommand(origin, mode, edge, ticks) {
     const player = origin.sourceEntity;
     if (!(player instanceof Player)) return failure("Only players can use this command.");
     const target = player.getBlockFromViewDirection({ maxDistance: 10 })?.block;
+    if (mode === "access") {
+        if (!LEVELS.includes(edge) || ticks !== undefined) return failure("Usage: /input access <private|trusted|members|everyone>");
+        system.run(() => {
+            const { container, slot, item } = getHeld(player);
+            const link = item && readAccess(item);
+            if (!link || link.creator !== player.id) return message(player, "rsp.input.access.denied");
+            const location = item.getDynamicProperty(LINK);
+            const dimension = item.getDynamicProperty(DIMENSION);
+            if (!isLocation(location) || !canBuild(player, location, dimension) || !canUseWireless(player, location, dimension, link)) return message(player, "rsp.input.access.denied");
+            if (link.group === null && edge !== "private") return message(player, "rsp.input.access.plot_required");
+            link.access = edge;
+            item.setDynamicProperty(ACCESS, JSON.stringify(link));
+            container.setItem(slot, item);
+            message(player, "rsp.input.access.changed");
+        });
+        return success();
+    }
     if (mode === "wireless") {
+        const access = edge ?? "private";
+        if (!LEVELS.includes(access) || ticks !== undefined) return failure("Usage: /input wireless [private|trusted|members|everyone]");
         if (!validBlock(target)) return failure("Look at a lever or button within 10 blocks.");
         const location = { ...target.location };
         const dimension = target.dimension.id;
         system.run(() => {
             const { container, slot, item } = getHeld(player);
             if (!container || !item) return player.sendMessage("Hold an item to link it.");
+            const current = world.getDimension(dimension).getBlock(location);
+            if (!validBlock(current) || !canBuild(player, location, dimension)) return message(player, "rsp.input.access.denied");
+            const group = wirelessPlot(player, location, dimension);
+            if (group === undefined || (group === null && access !== "private")) return message(player, "rsp.input.access.plot_required");
             clearItemLink(item);
+            item.setDynamicProperty(ACCESS, JSON.stringify({ creator: player.id, access, group: group?.id ?? null, owner: group?.owner_id ?? null }));
             item.setDynamicProperty(LINK, location);
             item.setDynamicProperty(DIMENSION, dimension);
             container.setItem(slot, item);
@@ -104,8 +137,8 @@ export function handleInputCommand(origin, mode, edge, ticks) {
         return success();
     }
     if (mode === "cooldown") {
-        if (edge !== "rising" && edge !== "falling") return reply(player, "rsp.unknownInputMode", [], false);
-        if (!Number.isSafeInteger(ticks) || ticks < 0) return reply(player, "rsp.noNegativeCooldown", [], false);
+        if (edge !== "rising" && edge !== "falling") return failure("Unknown input mode.");
+        if (!Number.isSafeInteger(ticks) || ticks < 0) return failure("Cooldown must be a non-negative whole number of ticks.");
         if (!validBlock(target)) return failure("Look at a lever or button within 10 blocks.");
         const key = keyFor(target);
         const type = target.typeId;
@@ -113,6 +146,7 @@ export function handleInputCommand(origin, mode, edge, ticks) {
             // Confirm the block still exists before writing its record.
             const current = world.getDimension(target.dimension.id).getBlock(target.location);
             if (!current || current.typeId !== type) return player.sendMessage({ translate: "rsp.inputRemoved" });
+            if (!canBuild(player, current.location, current.dimension.id)) return message(player, "rsp.input.access.denied");
             const record = records[key] ?? { type };
             record[edge] = ticks;
             record[`until_${edge}`] = 0;
@@ -189,6 +223,9 @@ world.beforeEvents.itemUse.subscribe(event => {
                 player.sendMessage("§cWireless input no longer exists. Item link cleared.");
                 return;
             }
+            const link = readAccess(item);
+            if (!link) return message(player, "rsp.input.access.relink");
+            if (!canUseWireless(player, targetLocation, dimensionId, link)) return message(player, "rsp.input.access.denied");
             const edge = nextEdge(block);
             const left = remaining(block, edge);
             if (left > 0) return feedback(player, left);
