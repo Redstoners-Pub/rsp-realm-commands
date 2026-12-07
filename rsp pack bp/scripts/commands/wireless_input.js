@@ -22,7 +22,12 @@ const getHeld = player => {
     return { container, slot, item: container?.getItem(slot) };
 };
 const stateName = block => block.typeId === "minecraft:lever" ? "open_bit" : "button_pressed_bit";
-const powered = block => block.permutation.getState(stateName(block)) === true;
+const powered = block => {
+    const state = block.permutation.getState(stateName(block));
+    return block.typeId === "minecraft:lever"
+        ? state === false
+        : state === true;
+};
 const nextEdge = block => block.typeId === "minecraft:lever" && powered(block) ? "falling" : "rising";
 
 let records = {};
@@ -172,20 +177,31 @@ const pendingManual = new Map();
 
 // Cancel manual lever/button interaction before Minecraft changes the state.
 world.beforeEvents.playerInteractWithBlock.subscribe(event => {
-    if (event.isFirstEvent === false || !validBlock(event.block)) return;
+    if (event.cancel || !validBlock(event.block)) return;
+
     const left = remaining(event.block, nextEdge(event.block));
-    if (left <= 0) {
-        pendingManual.set(event.player.id, { key: keyFor(event.block), state: powered(event.block) });
+
+    if (left > 0) {
+        event.cancel = true;
+        pendingManual.delete(event.player.id);
+
+        // Only display feedback once per click.
+        if (event.isFirstEvent !== false) {
+            system.run(() => feedback(event.player, left));
+        }
+
         return;
     }
-    pendingManual.delete(event.player.id);
-    event.cancel = true;
-    system.run(() => feedback(event.player, left));
+
+    pendingManual.set(event.player.id, {
+        key: keyFor(event.block),
+        state: powered(event.block)
+    });
 });
 
 // Record a successful manual activation after the vanilla block state changes.
 world.afterEvents.playerInteractWithBlock.subscribe(event => {
-    if (event.isFirstEvent === false || !validBlock(event.block)) return;
+    if (!validBlock(event.block)) return;
     const key = keyFor(event.block);
     const previous = pendingManual.get(event.player.id);
     pendingManual.delete(event.player.id);

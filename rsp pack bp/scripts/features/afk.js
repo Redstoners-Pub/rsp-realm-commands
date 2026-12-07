@@ -1,11 +1,10 @@
-import {system, world} from "@minecraft/server";
+import { system, world } from "@minecraft/server";
 
 const afkTimer = 20 * 60 * 5;
 const lastRotations = new Map();
 
 world.afterEvents.playerButtonInput.subscribe(event => {
-    const player = event.player;
-    resetAfkTimer(player);
+    resetAfkTimer(event.player);
 });
 
 system.runInterval(() => {
@@ -14,20 +13,29 @@ system.runInterval(() => {
             resetAfkTimer(player);
             continue;
         }
-        const currentTimer = player.getDynamicProperty("rsp:afkTimer") ?? 0;
+
+        const currentTimer =
+            player.getDynamicProperty("rsp:afkTimer") ?? 0;
+
         if (currentTimer < afkTimer) {
-            player.setDynamicProperty("rsp:afkTimer", currentTimer+1);
-        } else if (currentTimer === afkTimer) {
-            if (player.hasTag("afk")) { continue; }
+            player.setDynamicProperty("rsp:afkTimer", currentTimer + 1);
+        } else if (!player.hasTag("afk")) {
             player.addTag("afk");
-            if (player.hasTag("hideAfkMessages")) { continue; }
-            player.sendMessage({
-                translate: "rsp.nowAfk",
-                with: [String(player.name)]
-            })
+            broadcastAfkMessage(player, "rsp.nowAfk");
         }
     }
 }, 1);
+
+function broadcastAfkMessage(player, translationKey) {
+    for (const recipient of world.getAllPlayers()) {
+        if (recipient.hasTag("hideAfkMessages")) continue;
+
+        recipient.sendMessage({
+            translate: translationKey,
+            with: [player.name]
+        });
+    }
+}
 
 function hasCameraMoved(player) {
     const current = player.getRotation();
@@ -43,20 +51,23 @@ function hasCameraMoved(player) {
 
 function resetAfkTimer(player) {
     player.setDynamicProperty("rsp:afkTimer", 0);
+
     if (player.hasTag("afk")) {
         player.removeTag("afk");
-        if (!(player.hasTag("hideAfkMessages"))) {
-            player.sendMessage({
-                translate: "rsp.noLongerAfk",
-                with: [String(player.name)]
-            })
-        }
+        broadcastAfkMessage(player, "rsp.noLongerAfk");
     }
 }
 
-world.beforeEvents.playerLeave.subscribe(event => {
+world.afterEvents.playerLeave.subscribe(event => {
+    lastRotations.delete(event.playerId);
+});
+
+world.afterEvents.playerSpawn.subscribe(event => {
+    if (!event.initialSpawn) return;
+
     const player = event.player;
-    lastRotations.delete(event.player.id);
+
     player.removeTag("afk");
     player.setDynamicProperty("rsp:afkTimer", 0);
-})
+    lastRotations.set(player.id, player.getRotation());
+});

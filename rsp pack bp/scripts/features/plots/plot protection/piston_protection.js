@@ -42,6 +42,14 @@ function offset(location, direction, distance = 1) {
     };
 }
 
+function getBlock(dimension, location) {
+    try {
+        return dimension.getBlock(location);
+    } catch {
+        return undefined;
+    }
+}
+
 function shouldTrackPiston(location, direction) {
  const n=v=>((Math.floor(v)-5)%209+209)%209;
  const x=n(location.x),z=n(location.z);
