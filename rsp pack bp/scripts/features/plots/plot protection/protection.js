@@ -3,6 +3,7 @@ import { denialReason, bypass, roleFor, canHandleItem } from "../permissions.js"
 import { getPlotAt, isPlotRegistryReady } from "../registry.js";
 import { plotBounds } from "../geometry.js";
 import { PLOT_CONFIG } from "../config.js";
+import { isInteractableBlock, isModifyingInteraction } from "./interactable_blocks.js";
 import { plotMessage } from "../messages.js";
 const notices = new Map();
 function reject(event, location, dimensionId, action, blockType) {
@@ -19,6 +20,11 @@ export function notifyDenial(player, reason) {
 world.beforeEvents.playerBreakBlock.subscribe(e => reject(e, e.block.location, e.block.dimension.id, "destroy", e.block.typeId));
 world.beforeEvents.playerPlaceBlock.subscribe(e => reject(e, e.block.location, e.block.dimension.id, "build", e.permutationToPlace?.type.id));
 world.beforeEvents.playerInteractWithBlock.subscribe(e => {
+    if (isModifyingInteraction(e.block, e.itemStack)) {
+        reject(e, e.block.location, e.block.dimension.id, "build");
+        return;
+    }
+    if (!isInteractableBlock(e.block)) return;
     // Sneaking placement only; final placement event checks the actual permutation.
     const faces = {Up:[0,1,0],Down:[0,-1,0],North:[0,0,-1],South:[0,0,1],East:[1,0,0],West:[-1,0,0]};
     const face = faces[e.blockFace];
@@ -30,7 +36,7 @@ world.beforeEvents.playerInteractWithBlock.subscribe(e => {
         if (plot.group && plot.group.id === target.group?.id &&
             !denialReason(e.player,dest,e.block.dimension.id,"build",e.itemStack.typeId)) return;
     }
-    reject(e,e.block.location,e.block.dimension.id,"interact",e.itemStack ? undefined : e.block.typeId);
+    reject(e, e.block.location, e.block.dimension.id, "interact", e.block.typeId);
 });
 world.beforeEvents.playerInteractWithEntity.subscribe(e => reject(e, e.target.location, e.target.dimension.id, "interact"));
 world.afterEvents.playerLeave.subscribe(e => notices.delete(e.playerId));
