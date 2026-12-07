@@ -1,3 +1,4 @@
+import { protectionGroup, getPlotAt, isPlotRegistryReady } from "../registry.js";
 import { world, system } from "@minecraft/server";
 
 const CONFIG = {
@@ -67,75 +68,15 @@ function getLiquidType(block) {
 }
 
 function getPlotPosition(location) {
-    const {
-        plotSize,
-        plotSpacing,
-        plotStart
-    } = CONFIG;
-
-    const x = location.x - plotStart;
-    const z = location.z - plotStart;
-
-    const plotX = Math.floor(x / plotSpacing);
-    const plotZ = Math.floor(z / plotSpacing);
-
-    const localX = x - plotX * plotSpacing;
-    const localZ = z - plotZ * plotSpacing;
-
-    const inside =
-        localX < plotSize &&
-        localZ < plotSize;
-
-    const border =
-        (
-            (localX === plotSize ||
-                localX === plotSpacing - 1) &&
-            (localZ < plotSize ||
-                localZ === plotSize ||
-                localZ === plotSpacing - 1)
-        ) ||
-        (
-            (localZ === plotSize ||
-                localZ === plotSpacing - 1) &&
-            localX < plotSize
-        );
-
-    return {
-        plotX,
-        plotZ,
-        localX,
-        localZ,
-        inside,
-        border
-    };
+    const p=getPlotAt(location,CONFIG.dimension);
+    return {inside:protectionGroup(location)!==undefined,border:p.type==="border"};
 }
 
 function getBorderDistance(location) {
-    const position = getPlotPosition(location);
-
-    if (!position.inside) {
-        return Infinity;
-    }
-
-    return Math.min(
-        position.localX + 1,
-        CONFIG.plotSize - position.localX,
-        position.localZ + 1,
-        CONFIG.plotSize - position.localZ
-    );
-}
-
-function getMaximumReach(location, liquidType) {
-    const spread = liquidType === "lava"
-        ? CONFIG.lavaSpread
-        : CONFIG.waterSpread;
-
-    const drops = Math.max(
-        0,
-        location.y - CONFIG.minY
-    );
-
-    return spread * (drops + 1);
+ if(protectionGroup(location)===undefined)return Infinity;
+ const n=v=>((Math.floor(v)-5)%209+209)%209;
+ const x=n(location.x),z=n(location.z);
+ return x>=200||z>=200?0:Math.min(x+1,200-x,z+1,200-z);
 }
 
 function shouldTrackLiquid(location, liquidType) {
@@ -207,6 +148,7 @@ function checkLiquid(
     location,
     checkedNeighbours
 ) {
+    if (!isPlotRegistryReady()) return;
     const block = getBlock(dimension, location);
 
     // Keep unloaded liquids registered.
@@ -253,7 +195,7 @@ function checkLiquid(
             neighbourLocation
         );
 
-        if (position.inside) {
+        if (position.inside && protectionGroup(neighbourLocation) === protectionGroup(location)) {
             trackLiquid(neighbour);
         } else if (position.border) {
             createBarrier(neighbour);
@@ -262,6 +204,7 @@ function checkLiquid(
 }
 
 function checkBarrier(dimension, id, location) {
+    if (!isPlotRegistryReady()) return;
     const block = getBlock(dimension, location);
 
     if (!block) return;
@@ -271,6 +214,7 @@ function checkBarrier(dimension, id, location) {
         return;
     }
 
+    if (getPlotPosition(location).inside) { block.setType("minecraft:air"); temporaryBarriers.delete(id); return; }
     for (const direction of DIRECTIONS) {
         const neighbourLocation = offset(
             location,

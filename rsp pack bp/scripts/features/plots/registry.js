@@ -16,9 +16,21 @@ export function getOwnedGroups(name) {
 }
 export function getPlotAt(location, dimensionId) {
     const position = locatePlot(location, dimensionId);
-    if (position.type !== "plot") return position;
+    if (position.type === "outside") return position;
     const cell = getPlotCell(position.x, position.z);
-    return { ...position, cell, group: getPlotGroup(cell?.group_id) };
+    const group = getPlotGroup(cell?.group_id);
+    if (position.type === "plot") return {...position,cell,group};
+    if (!group || !cell.generated) return position;
+    const xs = position.localX >= PLOT_CONFIG.plotSize ? [0,1] : [0];
+    const zs = position.localZ >= PLOT_CONFIG.plotSize ? [0,1] : [0];
+    if (xs.every(dx=>zs.every(dz=>{const c=getPlotCell(position.x+dx,position.z+dz); return c?.generated && c.group_id===group.id;})))
+        return {...position,type:"plot",cell,group};
+    return position;
+}
+export function protectionGroup(location) {
+    if (!isPlotRegistryReady()) return undefined;
+    const p=getPlotAt(location,PLOT_CONFIG.dimension);
+    return p.group?.id ?? (p.type==="plot" && p.cell?.generated ? `unclaimed:${p.key}` : undefined);
 }
 export function isClaimingEnabled() { return isPlotRegistryReady() && cache.claimingEnabled; }
 function installSnapshot(data) {

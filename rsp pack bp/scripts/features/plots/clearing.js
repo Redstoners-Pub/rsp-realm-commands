@@ -1,15 +1,15 @@
 import { system, world, BlockVolume } from "@minecraft/server";
 import { PLOT_CONFIG as c } from "./config.js";
-import { plotBounds } from "./geometry.js";
+import { regions,rings } from "./merge_geometry.js";
 
 // Each fill is at most 16 * 16 * 128 = 32768 blocks.
-function fill(dimension, b, minY, maxY, type) {
+export function fill(dimension, b, minY, maxY, type) {
     for (let x=b.minX; x<=b.maxX; x+=16)
         for (let z=b.minZ; z<=b.maxZ; z+=16)
             for (let y=minY; y<=maxY; y+=128)
                 dimension.fillBlocks(new BlockVolume({x,y,z},{x:Math.min(x+15,b.maxX),y:Math.min(y+127,maxY),z:Math.min(z+15,b.maxZ)}),type);
 }
-function loaded(dimension,b) {
+export function loaded(dimension,b) {
     try {
         for(let x=Math.floor(b.minX/16);x<=Math.floor(b.maxX/16);x++)
             for(let z=Math.floor(b.minZ/16);z<=Math.floor(b.maxZ/16);z++)
@@ -21,11 +21,6 @@ function restore(dimension,b) {
     fill(dimension,b,c.surfaceY+1,319,"minecraft:air");
     fill(dimension,b,c.foundationY,c.surfaceY-1,c.blocks.foundation);
     fill(dimension,b,c.surfaceY,c.surfaceY,c.blocks.ground);
-    const w=c.groundRingWidth;
-    if(w>0) for(const ring of [
-        {...b,maxX:b.minX+w-1}, {...b,minX:b.maxX-w+1},
-        {...b,maxZ:b.minZ+w-1}, {...b,minZ:b.maxZ-w+1}
-    ]) fill(dimension,ring,c.surfaceY,c.surfaceY,c.blocks.groundRing);
     for(const entity of dimension.getEntities({location:{x:b.minX,y:dimension.heightRange.min,z:b.minZ},volume:{x:b.maxX-b.minX+1,y:dimension.heightRange.max-dimension.heightRange.min,z:b.maxZ-b.minZ+1}})) {
         if(entity.typeId==="minecraft:player") continue;
         const {x,z}=entity.location;
@@ -34,7 +29,7 @@ function restore(dimension,b) {
 }
 export async function clearPlotGroup(group,stillAllowed) {
     const dimension=world.getDimension(c.dimension);
-    const bounds=group.cells.map(cell=>plotBounds(cell.x,cell.z));
+    const bounds=regions(group.cells);
     if(!bounds.length) throw new Error("Empty plot group");
     const areas=[];
     try {
@@ -57,6 +52,7 @@ export async function clearPlotGroup(group,stillAllowed) {
         if(!stillAllowed()) throw new Error("Plot permissions changed");
         // All terrain writes happen synchronously, after loading and validation.
         for(const b of bounds) restore(dimension,b);
+        for(const b of rings(bounds)) fill(dimension,b,c.surfaceY,c.surfaceY,c.blocks.groundRing);
     } finally {
         for(const name of areas) try { dimension.runCommand(`tickingarea remove ${name}`); }
         catch(error) { console.warn(`[Plots] Could not remove ${name}: ${error}`); }

@@ -1,3 +1,4 @@
+import { protectionGroup } from "../registry.js";
 export const PISTON_DIRECTIONS = {
     0: { x: 0, y: -1, z: 0 },
     1: { x: 0, y: 1, z: 0 },
@@ -129,29 +130,7 @@ function getMobility(block) {
     return "movable";
 }
 
-export function getPlotKey(location) {
-    const plotSize = 200;
-    const spacing = 209;
-    const start = 5;
-
-    const x = Math.floor(location.x) - start;
-    const z = Math.floor(location.z) - start;
-
-    const plotX = Math.floor(x / spacing);
-    const plotZ = Math.floor(z / spacing);
-
-    const localX = x - plotX * spacing;
-    const localZ = z - plotZ * spacing;
-
-    if (
-        localX >= plotSize ||
-        localZ >= plotSize
-    ) {
-        return undefined;
-    }
-
-    return `${plotX},${plotZ}`;
-}
+export function getPlotKey(location) { return protectionGroup(location); }
 
 export function predictPistonMovement(block, expanding) {
     const dimension = block.dimension;

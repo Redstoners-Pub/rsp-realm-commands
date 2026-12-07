@@ -1,3 +1,4 @@
+import { protectionGroup, isPlotRegistryReady } from "../registry.js";
 import { world, system } from "@minecraft/server";
 import { trackLiquid } from "./liquid_protection.js";
 
@@ -45,25 +46,7 @@ function getBlock(dimension, location) {
     }
 }
 
-function getPlotKey(location) {
-    const x = location.x - CONFIG.plotStart;
-    const z = location.z - CONFIG.plotStart;
-
-    const plotX = Math.floor(x / CONFIG.plotSpacing);
-    const plotZ = Math.floor(z / CONFIG.plotSpacing);
-
-    const localX = x - plotX * CONFIG.plotSpacing;
-    const localZ = z - plotZ * CONFIG.plotSpacing;
-
-    if (
-        localX >= CONFIG.plotSize ||
-        localZ >= CONFIG.plotSize
-    ) {
-        return undefined;
-    }
-
-    return `${plotX},${plotZ}`;
-}
+function getPlotKey(location) { return protectionGroup(location); }
 
 function getOutputLocation(block) {
     const facing = block.permutation.getState(
@@ -172,6 +155,7 @@ export function trackDispenser(block) {
 }
 
 function checkDispenser(dimension, entry) {
+    if (!isPlotRegistryReady()) return;
     const block = getBlock(
         dimension,
         entry.location
@@ -190,7 +174,7 @@ function checkDispenser(dimension, entry) {
     if (!outputLocation) return;
 
     // Handle changes to the dispenser's direction.
-    if (key(outputLocation) !== key(entry.output)) {
+    if (key(outputLocation) !== key(entry.output) || entry.external !== (getPlotKey(outputLocation) !== getPlotKey(entry.location))) {
         unregisterDispenser(entry.location);
         trackDispenser(block);
         return;
@@ -407,7 +391,7 @@ system.run(() => {
     // Monitor activation of external dispensers only.
     system.runInterval(() => {
         for (const entry of trackedDispensers.values()) {
-            if (!entry.external) continue;
+            if (!entry.external || !isPlotRegistryReady() || getPlotKey(entry.output)===getPlotKey(entry.location)) continue;
 
             const block = getBlock(
                 dimension,

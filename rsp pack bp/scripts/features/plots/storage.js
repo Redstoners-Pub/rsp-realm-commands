@@ -31,3 +31,7 @@ export const setMember = (actor, username, x, z, role, admin=false) => request("
 export const mutateFlag = (body) => request("/plots/flag", body);
 
 export const serverPlot = (x,z) => request("/plots/server",{x,z,admin:true});
+
+export const mergePlots = body => request("/plots/merge",body);
+
+export const unlinkPlots = body => request("/plots/unlink",body);

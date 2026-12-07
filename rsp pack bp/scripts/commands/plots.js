@@ -11,9 +11,11 @@ import { plotMessage } from "../features/plots/messages.js";
 import { roleFor, bypass, canManage } from "../features/plots/permissions.js";
 import { getFlag, getFlagDefinition, listFlags, parseFlag } from "../features/plots/flags/registry.js";
 import { clearPlotGroup } from "../features/plots/clearing.js";
+import {planMerge,applyMerge,checkLoaded,planUnlink,applyUnlink} from "../features/plots/merging.js";
 const pendingClears = new Map();
-const aliases = {c:"claim",auto:"auto",v:"visit",h:"home",l:"list",i:"info",a:"admin",t:"trust",add:"add",d:"deny",r:"remove",k:"kick",setowner:"setowner",flag:"flag",clear:"clear",confirm:"confirm"};
-const errors = {"Not plot owner":"not_owner","Cannot change owner membership":"owner_membership","Public claiming disabled":"disabled","Claim limit reached":"limit_reached","Already owned":"owned","Unowned plot":"unowned","No available plots":"no_available","Unknown player":"unknown_player","Plot not registered as generated":"not_generated"};
+const pendingUnlinks = new Map();
+const aliases = {c:"claim",auto:"auto",v:"visit",h:"home",l:"list",i:"info",a:"admin",t:"trust",add:"add",d:"deny",r:"remove",k:"kick",setowner:"setowner",flag:"flag",clear:"clear",confirm:"confirm",merge:"merge",unlink:"unlink"};
+const errors = {"Unlink first":"unlink_first","Invalid merge":"merge_invalid","Not plot owner":"not_owner","Cannot change owner membership":"owner_membership","Public claiming disabled":"disabled","Claim limit reached":"limit_reached","Already owned":"owned","Unowned plot":"unowned","No available plots":"no_available","Unknown player":"unknown_player","Plot not registered as generated":"not_generated"};
 let queue = Promise.resolve();
 function tell(player,key,...args) {
     if (player.isValid) player.sendMessage(plotMessage(key,...args));
@@ -54,13 +56,88 @@ async function execute(player,mode,arg,value,amount) {
         if (!here.cell?.generated) { tell(player,"not_generated"); return false; }
         return true;
     };
+    if(mode==="unlink" || (mode==="confirm" && pendingUnlinks.has(player.id))){
+        if(!current()||!here.group||here.group.cells.length<2)return tell(player,"merge_invalid");
+        const admin=player.hasTag("plot_admin");
+        if(!admin&&!canManage(player,here.group))return tell(player,"not_owner");
+        if(mode==="unlink"){
+            pendingClears.delete(player.id);
+            const pending={id:here.group.id,owner:here.group.owner_id,cells:label(here.group),expires:Date.now()+30000};
+            pendingUnlinks.set(player.id,pending);
+            system.runTimeout(()=>{if(pendingUnlinks.get(player.id)===pending)pendingUnlinks.delete(player.id);},620);
+            return tell(player,"unlink_confirm");
+        }
+        const pending=pendingUnlinks.get(player.id);pendingUnlinks.delete(player.id);
+        if(pending.expires<Date.now()||pending.id!==here.group.id||pending.owner!==here.group.owner_id||pending.cells!==label(here.group))return tell(player,"clear_no_confirmation");
+        const plan=planUnlink(here.group);
+        if(!checkLoaded({added:plan.removed,old:plan.next}))return tell(player,"merge_unloaded");
+        await storage.unlinkPlots({actor:player.name,admin,x:here.x,z:here.z});
+        if(!await registry.refreshAfterMutation())return tell(player,"refresh_failed");
+        applyUnlink(plan);return tell(player,"unlink_success");
+    }
+    if (mode === "merge") {
+        if (!current() || !here.group) return tell(player,"unowned");
+        const admin=player.hasTag("plot_admin");
+        if (!admin && !canManage(player,here.group)) return tell(player,"not_owner");
+        const v=player.getViewDirection();
+        const direction=arg ?? (Math.abs(v.x)>Math.abs(v.z)?(v.x>0?"east":"west"):(v.z>0?"south":"north"));
+        const delta={east:[1,0],west:[-1,0],north:[0,-1],south:[0,1]}[direction];
+        if(!Array.isArray(delta))return tell(player,"merge_invalid");
+        const target=registry.getPlotCell(here.x+delta[0],here.z+delta[1]);
+        const other=registry.getPlotGroup(target?.group_id);
+        if(!other||other.id===here.group.id||other.owner_id!==here.group.owner_id)return tell(player,"merge_invalid");
+        const plan=planMerge(here.group,other);
+        if(!checkLoaded(plan))return tell(player,"merge_unloaded");
+        await storage.mergePlots({actor:player.name,admin,x:here.x,z:here.z,targetX:target.x,targetZ:target.z});
+        if(!await registry.refreshAfterMutation())return tell(player,"refresh_failed");
+        applyMerge(plan);
+        return tell(player,"merge_success");
+    }
     if (mode === "clear" || mode === "confirm") {
         const pending = pendingClears.get(player.id);
         pendingClears.delete(player.id);
         if (!current()) return;
         if (!here.group) return tell(player,"unowned");
         if (!player.hasTag("plot_admin") && !canManage(player,here.group)) return tell(player,"not_owner");
-        if (mode === "clear") {
+        if(mode==="unlink" || (mode==="confirm" && pendingUnlinks.has(player.id))){
+        if(!current()||!here.group||here.group.cells.length<2)return tell(player,"merge_invalid");
+        const admin=player.hasTag("plot_admin");
+        if(!admin&&!canManage(player,here.group))return tell(player,"not_owner");
+        if(mode==="unlink"){
+            pendingClears.delete(player.id);
+            const pending={id:here.group.id,owner:here.group.owner_id,cells:label(here.group),expires:Date.now()+30000};
+            pendingUnlinks.set(player.id,pending);
+            system.runTimeout(()=>{if(pendingUnlinks.get(player.id)===pending)pendingUnlinks.delete(player.id);},620);
+            return tell(player,"unlink_confirm");
+        }
+        const pending=pendingUnlinks.get(player.id);pendingUnlinks.delete(player.id);
+        if(pending.expires<Date.now()||pending.id!==here.group.id||pending.owner!==here.group.owner_id||pending.cells!==label(here.group))return tell(player,"clear_no_confirmation");
+        const plan=planUnlink(here.group);
+        if(!checkLoaded({added:plan.removed,old:plan.next}))return tell(player,"merge_unloaded");
+        await storage.unlinkPlots({actor:player.name,admin,x:here.x,z:here.z});
+        if(!await registry.refreshAfterMutation())return tell(player,"refresh_failed");
+        applyUnlink(plan);return tell(player,"unlink_success");
+    }
+    if (mode === "merge") {
+        if (!current() || !here.group) return tell(player,"unowned");
+        const admin=player.hasTag("plot_admin");
+        if (!admin && !canManage(player,here.group)) return tell(player,"not_owner");
+        const v=player.getViewDirection();
+        const direction=arg ?? (Math.abs(v.x)>Math.abs(v.z)?(v.x>0?"east":"west"):(v.z>0?"south":"north"));
+        const delta={east:[1,0],west:[-1,0],north:[0,-1],south:[0,1]}[direction];
+        if(!Array.isArray(delta))return tell(player,"merge_invalid");
+        const target=registry.getPlotCell(here.x+delta[0],here.z+delta[1]);
+        const other=registry.getPlotGroup(target?.group_id);
+        if(!other||other.id===here.group.id||other.owner_id!==here.group.owner_id)return tell(player,"merge_invalid");
+        const plan=planMerge(here.group,other);
+        if(!checkLoaded(plan))return tell(player,"merge_unloaded");
+        await storage.mergePlots({actor:player.name,admin,x:here.x,z:here.z,targetX:target.x,targetZ:target.z});
+        if(!await registry.refreshAfterMutation())return tell(player,"refresh_failed");
+        applyMerge(plan);
+        return tell(player,"merge_success");
+    }
+    if (mode === "clear") {
+            pendingUnlinks.delete(player.id);
             pendingClears.set(player.id,{groupId:here.group.id,ownerId:here.group.owner_id,expires:Date.now()+30000});
             system.runTimeout(()=>{
                 const request = pendingClears.get(player.id);
@@ -120,7 +197,7 @@ async function execute(player,mode,arg,value,amount) {
         const g = here.group;
         const roles = role => [...g.members.filter(m=>m.role===role).map(m=>registry.getOwnerName(m.player_id) ?? "?"), ...(g.wildcard===role?["*"]:[])].join(", ");
         const line = (key, value) => ({translate:`rsp.plots.info_${key}`,with:{rawtext:[value ? {text:String(value)} : {translate:"rsp.plots.none"}]}});
-        const fields = {id:label(g),alias:g.alias,owner:g.owner_id === null ? "Server" : registry.getOwnerName(g.owner_id),trusted:roles("trusted"),members:roles("member"),denied:roles("denied"),flags:Object.entries(g.flags).map(([k,v])=>`${k}: ${JSON.stringify(v)}`).join(", "),size:`${config.plotSize} × ${config.plotSize}`};
+        const fields = {id:label(g),alias:g.alias,owner:g.owner_id === null ? "Server" : registry.getOwnerName(g.owner_id),trusted:roles("trusted"),members:roles("member"),denied:roles("denied"),flags:Object.entries(g.flags).map(([k,v])=>`${k}: ${JSON.stringify(v)}`).join(", "),size:`${g.cells.length} × ${config.plotSize} × ${config.plotSize}`};
         if (arg && Object.hasOwn(fields,arg)) return player.sendMessage(line(arg,fields[arg]));
         player.sendMessage({translate:"rsp.plots.info_header"});
         for (const [key,value] of Object.entries(fields)) player.sendMessage(line(key,value));
@@ -184,6 +261,7 @@ async function execute(player,mode,arg,value,amount) {
         return changed(player,"server_assigned",()=>[here.key],()=>storage.serverPlot(here.x,here.z));
     }
     if (arg === "unassign") {
+        if(here.group?.cells.length>1)return tell(player,"unlink_first");
         if (!current()) return;
         return changed(player,"unassigned",()=>[here.key],()=>storage.unassignPlot(here.x,here.z));
     }

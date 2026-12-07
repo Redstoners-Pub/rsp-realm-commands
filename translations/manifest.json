@@ -7,7 +7,7 @@
         "version": [
             1,
             4,
-            1
+            2
         ],
         "min_engine_version": [
             1,
@@ -29,7 +29,7 @@
     "dependencies": [
         {
             "uuid": "1df08878-ee9a-46b2-a100-93fd93cb7e31",
-            "version": [ 1, 7, 1 ]
+            "version": [ 1, 8, 0 ]
         }
     ]
 }

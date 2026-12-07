@@ -1,3 +1,4 @@
+import { protectionGroup, isPlotRegistryReady } from "../registry.js";
 import {
     world,
     system,
@@ -42,53 +43,9 @@ function offset(location, direction, distance = 1) {
 }
 
 function shouldTrackPiston(location, direction) {
-    const plotSize = 200;
-    const spacing = 209;
-    const start = 5;
-
-    const localX =
-        ((Math.floor(location.x) - start) % spacing + spacing) % spacing;
-
-    const localZ =
-        ((Math.floor(location.z) - start) % spacing + spacing) % spacing;
-
-    // Ignore roads and borders.
-    if (localX >= plotSize || localZ >= plotSize) {
-        return false;
-    }
-
-    const borders = [
-        { distance: localX + 1, x: -1, z: 0 },
-        { distance: plotSize - localX, x: 1, z: 0 },
-        { distance: localZ + 1, x: 0, z: -1 },
-        { distance: plotSize - localZ, x: 0, z: 1 }
-    ];
-
-    return borders.some(border => {
-        // Fall back to the maximum distance if facing is unknown.
-        if (!direction) {
-            return border.distance <= TRACKING_DISTANCE;
-        }
-
-        const dot =
-            direction.x * border.x +
-            direction.z * border.z;
-
-        const reach =
-            dot > 0 ? 13 :
-                dot < 0 ? 10 :
-                    11;
-
-        return border.distance <= reach;
-    });
-}
-
-function getBlock(dimension, location) {
-    try {
-        return dimension.getBlock(location);
-    } catch {
-        return undefined;
-    }
+ const n=v=>((Math.floor(v)-5)%209+209)%209;
+ const x=n(location.x),z=n(location.z);
+ return x>=200||z>=200||Math.min(x+1,200-x,z+1,200-z)<=TRACKING_DISTANCE;
 }
 
 // ─── Piston tracking ─────────────────────────────
@@ -385,6 +342,7 @@ function checkPiston(dimension, id, location) {
         return;
     }
 
+    if (!isPlotRegistryReady()) return;
     const power = block.getRedstonePower();
 
     if (block.typeId === LOCKED_TYPE) {
