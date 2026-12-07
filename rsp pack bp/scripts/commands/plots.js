@@ -10,7 +10,9 @@ import * as storage from "../features/plots/storage.js";
 import { plotMessage } from "../features/plots/messages.js";
 import { roleFor, bypass, canManage } from "../features/plots/permissions.js";
 import { getFlag, getFlagDefinition, listFlags, parseFlag } from "../features/plots/flags/registry.js";
-const aliases = {c:"claim",auto:"auto",v:"visit",h:"home",l:"list",i:"info",a:"admin",t:"trust",add:"add",d:"deny",r:"remove",k:"kick",setowner:"setowner",flag:"flag"};
+import { clearPlotGroup } from "../features/plots/clearing.js";
+const pendingClears = new Map();
+const aliases = {c:"claim",auto:"auto",v:"visit",h:"home",l:"list",i:"info",a:"admin",t:"trust",add:"add",d:"deny",r:"remove",k:"kick",setowner:"setowner",flag:"flag",clear:"clear",confirm:"confirm"};
 const errors = {"Not plot owner":"not_owner","Cannot change owner membership":"owner_membership","Public claiming disabled":"disabled","Claim limit reached":"limit_reached","Already owned":"owned","Unowned plot":"unowned","No available plots":"no_available","Unknown player":"unknown_player","Plot not registered as generated":"not_generated"};
 let queue = Promise.resolve();
 function tell(player,key,...args) {
@@ -52,6 +54,32 @@ async function execute(player,mode,arg,value,amount) {
         if (!here.cell?.generated) { tell(player,"not_generated"); return false; }
         return true;
     };
+    if (mode === "clear" || mode === "confirm") {
+        const pending = pendingClears.get(player.id);
+        pendingClears.delete(player.id);
+        if (!current()) return;
+        if (!here.group) return tell(player,"unowned");
+        if (!player.hasTag("plot_admin") && !canManage(player,here.group)) return tell(player,"not_owner");
+        if (mode === "clear") {
+            pendingClears.set(player.id,{groupId:here.group.id,ownerId:here.group.owner_id,expires:Date.now()+30000});
+            system.runTimeout(()=>{
+                const request = pendingClears.get(player.id);
+                if (request && request.expires <= Date.now()) pendingClears.delete(player.id);
+            }, 620);
+            return tell(player,"clear_confirm",label(here.group));
+        }
+        if (!pending || pending.expires < Date.now() || pending.groupId !== here.group.id || pending.ownerId !== here.group.owner_id)
+            return tell(player,"clear_no_confirmation");
+        try {
+            await clearPlotGroup(here.group,()=>registry.isPlotRegistryReady() && player.isValid &&
+                registry.getPlotGroup(pending.groupId)?.owner_id === pending.ownerId &&
+                (player.hasTag("plot_admin") || canManage(player,registry.getPlotGroup(pending.groupId))));
+            return tell(player,"clear_success",label(here.group));
+        } catch (error) {
+            console.warn(`[Plots] Clear failed: ${error.stack ?? error}`);
+            return tell(player,"clear_failed");
+        }
+    }
     if (mode === "flag") {
         if (!current()) return;
         if (!here.group) return tell(player,"unowned");

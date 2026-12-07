@@ -19,8 +19,8 @@ import {handleGuideCommand} from "./commands/guide";
 
 system.beforeEvents.startup.subscribe((event) => {
     const registry = event.customCommandRegistry;
-    registry.registerEnum("rsp:plot_mode", ["claim", "auto", "visit", "home", "list", "info", "admin", "trust", "add", "deny", "remove", "kick", "setowner", "flag"]);
-    registry.registerEnum("rsp:short_mode", ["c", "auto", "v", "h", "l", "i", "a", "t", "add", "d", "r", "k", "setowner", "flag"]);
+    registry.registerEnum("rsp:plot_mode", ["claim", "auto", "visit", "home", "list", "info", "admin", "trust", "add", "deny", "remove", "kick", "setowner", "flag", "clear", "confirm"]);
+    registry.registerEnum("rsp:short_mode", ["c", "auto", "v", "h", "l", "i", "a", "t", "add", "d", "r", "k", "setowner", "flag", "clear", "confirm"]);
     registry.registerEnum("rsp:admin_action", ["set", "remove"]);
     registry.registerEnum("rsp:rod_direction", [
         "down",
