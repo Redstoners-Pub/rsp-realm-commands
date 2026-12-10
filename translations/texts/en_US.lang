@@ -427,3 +427,7 @@ rsp.plots.merge_success=Plots merged.
 rsp.plots.unlink_confirm=Unlinking destroys builds on internal roads. Use /plot confirm within 30 seconds.
 rsp.plots.unlink_success=Plots unlinked.
 rsp.plots.unlink_first=Unlink the merged group before unassigning it.
+rsp.settings.appearance.title=Appearance
+rsp.settings.appearance.theme=UI Style
+rsp.settings.appearance.modern=Modern
+rsp.settings.appearance.ore=Ore

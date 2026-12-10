@@ -29,7 +29,8 @@ import "./features/plots/plot protection/trident_protection.js";
 import "./features/plots/plot protection/piston_protection.js";
 import "./features/plots/plot protection/liquid_protection.js";
 import "./features/plots/plot protection/dispenser_protection.js";
+import "./features/plots/plot protection/entity_protection.js";
 
 import "./features/guide/categories/general.js";
 
-import "./features/plots/plot protection/entity_protection.js";
+import "./settings/ore_bridge.js";

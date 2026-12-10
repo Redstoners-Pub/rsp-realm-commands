@@ -118,7 +118,7 @@ if (world.beforeEvents.entityHurt) {
 }
 
 // Intercept direct attacks, including entities that bypass entityHurt.
-world.beforeEvents.playerItemAttackEntity.subscribe(event => {
+world.beforeEvents.playerInteractWithEntity.subscribe(event => {
     const target = event.target;
 
     if (target.typeId === "minecraft:player") return;

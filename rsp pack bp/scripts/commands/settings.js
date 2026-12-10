@@ -1,3 +1,4 @@
+import "../settings/categories/appearance.js";
 import { Player, system, CustomCommandStatus } from "@minecraft/server";
 import "../settings/categories/ping.js";
 import "../settings/categories/gameplay.js";

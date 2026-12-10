@@ -1,7 +1,8 @@
 {
   "dependencies": {
-    "@minecraft/server": "^2.12.0-beta.1.26.66-stable",
-    "@minecraft/server-admin": "^1.0.0-beta.1.26.66-stable",
-    "@minecraft/server-ui": "^2.4.0-beta.1.26.66-stable"
+    "@minecraft/server": "^2.13.0-beta.1.26.70-stable",
+    "@minecraft/server-admin": "^1.0.0-beta.1.27.0-preview.20",
+    "@minecraft/server-net": "^1.0.0-beta.1.27.0-preview.20",
+    "@minecraft/server-ui": "^2.6.0-beta.1.27.0-preview.20"
   }
 }

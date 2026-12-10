@@ -1,3 +1,5 @@
+import { getUiTheme } from "../ui/theme.js";
+import { openOreSettings } from "./ore_bridge.js";
 import { ActionFormData } from "@minecraft/server-ui";
 import { openCategory } from "./renderer.js";
 
@@ -52,7 +54,13 @@ export function registerSettingsCategory(category) {
     categories.set(category.id, category);
 }
 
-export async function showSettings(player) {
+export function getSettingsCategories() { return [...categories.values()]; }
+
+export function showSettings(player) {
+    return getUiTheme(player) === "ore" ? openOreSettings(player) : showModernSettings(player);
+}
+
+export async function showModernSettings(player) {
     const entries = [...categories.values()];
     try {
         const form = new ActionFormData().title(tr("rsp.settings.title"))
