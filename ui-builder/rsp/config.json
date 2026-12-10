@@ -1,0 +1,91 @@
+{
+  "$schema": "./node_modules/@bedrock-core/builder/schemas/config.schema.json",
+  "targetVersion": "1.26.50",
+  "name": "rsp",
+  "description": "A Minecraft Bedrock addon with custom UI",
+  "authors": [
+    "AshleyRedstone"
+  ],
+  "packs": {
+    "behaviorPack": "./packs/BP",
+    "resourcePack": "./packs/RP"
+  },
+  "bedrockCore": {
+    "formatVersion": "1.0.0",
+    "profiles": {
+      "build": {
+        "debug": false,
+        "pretty": false,
+        "export": {
+          "behaviorPack": "./build/rsp_bp",
+          "resourcePack": "./build/rsp_rp"
+        }
+      },
+      "build-optimized": {
+        "debug": false,
+        "pretty": false,
+        "export": {
+          "behaviorPack": "./build/production/rsp_bp",
+          "resourcePack": "./build/production/rsp_rp"
+        }
+      },
+      "default": {
+        "debug": true,
+        "pretty": {
+          "indent": "tab"
+        },
+        "stages": {
+          "ui-compiler": {
+            "stamp": true
+          }
+        },
+        "export": {
+          "behaviorPack": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/rsp",
+          "resourcePack": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/rsp"
+        }
+      },
+      "test": {
+        "debug": true,
+        "pretty": {
+          "indent": "tab"
+        },
+        "stages": {
+          "manifest": {
+            "manifestPath": "./packs/BP/manifest.test.json"
+          },
+          "bundler": {
+            "tsconfig": "tsconfig.test.json"
+          }
+        },
+        "export": {
+          "behaviorPack": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/rsp",
+          "resourcePack": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/rsp"
+        }
+      },
+      "build-test": {
+        "debug": true,
+        "pretty": {
+          "indent": "tab"
+        },
+        "stages": {
+          "manifest": {
+            "manifestPath": "./packs/BP/manifest.test.json"
+          },
+          "bundler": {
+            "tsconfig": "tsconfig.test.json"
+          }
+        },
+        "export": {
+          "behaviorPack": "./build/test/BP",
+          "resourcePack": "./build/test/RP"
+        }
+      }
+    },
+    "staging": {
+      "exclude": [
+        "build",
+        "dist"
+      ]
+    }
+  }
+}

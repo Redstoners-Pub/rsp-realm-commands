@@ -249,3 +249,16 @@ rsp.plots.info_members=
 rsp.plots.info_denied=
 rsp.plots.info_flags=
 rsp.plots.info_size=
+
+rsp.settings.ping.toggle.title=
+rsp.settings.gameplay.nodrops.title=
+rsp.settings.gameplay.burnout_torch.title=
+rsp.settings.gameplay.auto_cauldron.title=
+rsp.settings.gameplay.auto_slab.title=
+rsp.settings.gameplay.no_item_pickup.title=
+rsp.settings.chat.death_messages.title=
+rsp.settings.chat.afk_messages.title=
+rsp.settings.translation.enabled.title=
+rsp.settings.translation.show_original.title=
+rsp.settings.state.on=
+rsp.settings.state.off=

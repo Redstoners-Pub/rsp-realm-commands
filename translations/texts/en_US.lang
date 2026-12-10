@@ -431,3 +431,16 @@ rsp.settings.appearance.title=Appearance
 rsp.settings.appearance.theme=UI Style
 rsp.settings.appearance.modern=Modern
 rsp.settings.appearance.ore=Ore
+
+rsp.settings.ping.toggle.title=Pings
+rsp.settings.gameplay.nodrops.title=Prevent Item Drops
+rsp.settings.gameplay.burnout_torch.title=Remove Burnt-out Torches
+rsp.settings.gameplay.auto_cauldron.title=Auto Water Cauldron
+rsp.settings.gameplay.auto_slab.title=Auto Top Slab
+rsp.settings.gameplay.no_item_pickup.title=Prevent Item Pickup
+rsp.settings.chat.death_messages.title=Death Messages
+rsp.settings.chat.afk_messages.title=AFK Messages
+rsp.settings.translation.enabled.title=Chat Translation
+rsp.settings.translation.show_original.title=Show Original Message
+rsp.settings.state.on=ON
+rsp.settings.state.off=OFF

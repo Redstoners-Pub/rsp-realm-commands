@@ -1,0 +1,4819 @@
+nohup: ignoring input
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,060  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+./
+manifest.json
+items/
+items/core-ui/
+items/core-ui/ashleyredstone_rsp/
+items/core-ui/ashleyredstone_rsp/count.json
+items/core-ui/ashleyredstone_rsp/guard.json
+items/core-ui/ashleyredstone_rsp/sentinel.json
+items/core-ui/ashleyredstone_rsp/transport.json
+scripts/
+scripts/main.js
+scripts/UI/
+scripts/UI/screens/
+texts/
+texts/en_US.lang
+texts/languages.json
+
+sent 133,886 bytes  received 211 bytes  268,194.00 bytes/sec
+total size is 132,975  speedup is 0.99
+sending incremental file list
+./
+manifest.json
+texts/
+texts/en_US.lang
+texts/languages.json
+ui/
+ui/_ui_defs.json
+ui/chest_screen.json
+ui/data_driven_container_screen.json
+ui/virtual_container_screen.json
+ui/core-ui/
+ui/core-ui/screens/
+ui/core-ui/screens/ashleyredstone_rsp_router.json
+ui/core-ui/screens/ashleyredstone_rsp/
+ui/core-ui/screens/ashleyredstone_rsp/faces.json
+ui/core-ui/screens/ashleyredstone_rsp/virtual_settings.json
+ui/core-ui/support/
+ui/core-ui/support/ashleyredstone_rsp.json
+
+sent 71,840 bytes  received 268 bytes  144,216.00 bytes/sec
+total size is 70,667  speedup is 0.98
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,060  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,975  speedup is 250.90
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,667  speedup is 104.38
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,060  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,975  speedup is 250.90
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,667  speedup is 104.38
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,060  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,975  speedup is 250.90
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,667  speedup is 104.38
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,975  speedup is 250.90
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,667  speedup is 104.38
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,975  speedup is 250.90
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,667  speedup is 104.38
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,975  speedup is 250.90
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,667  speedup is 104.38
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,975  speedup is 250.90
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,667  speedup is 104.38
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 656 bytes  received 18 bytes  1,348.00 bytes/sec
+total size is 77,673  speedup is 115.24
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 656 bytes  received 18 bytes  1,348.00 bytes/sec
+total size is 77,673  speedup is 115.24
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 656 bytes  received 18 bytes  1,348.00 bytes/sec
+total size is 77,673  speedup is 115.24
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 656 bytes  received 18 bytes  1,348.00 bytes/sec
+total size is 77,673  speedup is 115.24
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 652 bytes  received 18 bytes  1,340.00 bytes/sec
+total size is 77,673  speedup is 115.93
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 652 bytes  received 18 bytes  1,340.00 bytes/sec
+total size is 77,673  speedup is 115.93
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 652 bytes  received 18 bytes  1,340.00 bytes/sec
+total size is 77,673  speedup is 115.93
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 510 bytes  received 19 bytes  1,058.00 bytes/sec
+total size is 132,961  speedup is 251.34
+sending incremental file list
+
+sent 652 bytes  received 18 bytes  1,340.00 bytes/sec
+total size is 77,673  speedup is 115.93
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,994  speedup is 250.93
+sending incremental file list
+
+sent 665 bytes  received 18 bytes  1,366.00 bytes/sec
+total size is 77,674  speedup is 113.72
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,994  speedup is 250.93
+sending incremental file list
+
+sent 665 bytes  received 18 bytes  1,366.00 bytes/sec
+total size is 77,674  speedup is 113.72
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,994  speedup is 250.93
+sending incremental file list
+
+sent 665 bytes  received 18 bytes  1,366.00 bytes/sec
+total size is 77,674  speedup is 113.72
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,994  speedup is 250.93
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 77,674  speedup is 114.39
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,994  speedup is 250.93
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 77,674  speedup is 114.39
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,994  speedup is 250.93
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 77,674  speedup is 114.39
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,994  speedup is 250.93
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 77,674  speedup is 114.39
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,668  speedup is 105.86
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,668  speedup is 105.86
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,668  speedup is 105.86
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,668  speedup is 105.86
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,668  speedup is 105.86
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 655 bytes  received 18 bytes  1,346.00 bytes/sec
+total size is 71,668  speedup is 106.49
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 655 bytes  received 18 bytes  1,346.00 bytes/sec
+total size is 71,668  speedup is 106.49
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 655 bytes  received 18 bytes  1,346.00 bytes/sec
+total size is 71,668  speedup is 106.49
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,013  speedup is 250.97
+sending incremental file list
+
+sent 655 bytes  received 18 bytes  1,346.00 bytes/sec
+total size is 71,668  speedup is 106.49
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 667 bytes  received 18 bytes  1,370.00 bytes/sec
+total size is 68,688  speedup is 100.27
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 667 bytes  received 18 bytes  1,370.00 bytes/sec
+total size is 68,688  speedup is 100.27
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 667 bytes  received 18 bytes  1,370.00 bytes/sec
+total size is 68,688  speedup is 100.27
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 68,688  speedup is 101.16
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 68,688  speedup is 101.16
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 68,688  speedup is 101.16
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 68,688  speedup is 101.16
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 102,969  speedup is 151.65
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 103,027  speedup is 151.73
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 102,969  speedup is 151.65
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 102,969  speedup is 151.65
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 102,969  speedup is 151.65
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 661 bytes  received 18 bytes  1,358.00 bytes/sec
+total size is 102,969  speedup is 151.65
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 132,876  speedup is 250.71
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 102,969  speedup is 151.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,686  speedup is 105.89
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,686  speedup is 105.89
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 71,686  speedup is 105.89
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 657 bytes  received 18 bytes  1,350.00 bytes/sec
+total size is 71,686  speedup is 106.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 657 bytes  received 18 bytes  1,350.00 bytes/sec
+total size is 71,686  speedup is 106.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 657 bytes  received 18 bytes  1,350.00 bytes/sec
+total size is 71,686  speedup is 106.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 657 bytes  received 18 bytes  1,350.00 bytes/sec
+total size is 71,686  speedup is 106.20
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 660 bytes  received 18 bytes  1,356.00 bytes/sec
+total size is 116,851  speedup is 172.35
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 660 bytes  received 18 bytes  1,356.00 bytes/sec
+total size is 116,851  speedup is 172.35
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 660 bytes  received 18 bytes  1,356.00 bytes/sec
+total size is 116,851  speedup is 172.35
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 660 bytes  received 18 bytes  1,356.00 bytes/sec
+total size is 116,851  speedup is 172.35
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 511 bytes  received 19 bytes  1,060.00 bytes/sec
+total size is 133,015  speedup is 250.97
+sending incremental file list
+
+sent 660 bytes  received 18 bytes  1,356.00 bytes/sec
+total size is 116,851  speedup is 172.35
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+scripts/main.js
+scripts/generated/
+
+sent 428,674 bytes  received 46 bytes  857,440.00 bytes/sec
+total size is 430,312  speedup is 1.00
+sending incremental file list
+manifest.json
+ui/core-ui/screens/ashleyredstone_rsp/virtual_settings.json
+
+sent 27,750 bytes  received 68 bytes  55,636.00 bytes/sec
+total size is 70,685  speedup is 2.54
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,312  speedup is 754.93
+sending incremental file list
+
+sent 666 bytes  received 18 bytes  1,368.00 bytes/sec
+total size is 70,685  speedup is 103.34
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,312  speedup is 754.93
+sending incremental file list
+
+sent 666 bytes  received 18 bytes  1,368.00 bytes/sec
+total size is 70,685  speedup is 103.34
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,312  speedup is 754.93
+sending incremental file list
+
+sent 666 bytes  received 18 bytes  1,368.00 bytes/sec
+total size is 70,685  speedup is 103.34
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+scripts/main.js
+
+sent 428,673 bytes  received 43 bytes  857,432.00 bytes/sec
+total size is 430,310  speedup is 1.00
+sending incremental file list
+ui/core-ui/screens/ashleyredstone_rsp/faces.json
+ui/core-ui/screens/ashleyredstone_rsp/virtual_settings.json
+
+sent 35,132 bytes  received 60 bytes  70,384.00 bytes/sec
+total size is 70,686  speedup is 2.01
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,310  speedup is 749.67
+sending incremental file list
+
+sent 662 bytes  received 18 bytes  1,360.00 bytes/sec
+total size is 70,686  speedup is 103.95
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,310  speedup is 749.67
+sending incremental file list
+
+sent 662 bytes  received 18 bytes  1,360.00 bytes/sec
+total size is 70,686  speedup is 103.95
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,310  speedup is 749.67
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,310  speedup is 749.67
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,310  speedup is 749.67
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,310  speedup is 749.67
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+manifest.json
+
+sent 1,396 bytes  received 43 bytes  2,878.00 bytes/sec
+total size is 430,310  speedup is 299.03
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,024  speedup is 301.36
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,109  speedup is 301.42
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,109  speedup is 301.42
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,109  speedup is 301.42
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,109  speedup is 301.42
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,185  speedup is 301.38
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,185  speedup is 301.38
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,952 bytes  received 31 bytes  11,966.00 bytes/sec
+total size is 1,803,185  speedup is 301.38
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,951 bytes  received 31 bytes  11,964.00 bytes/sec
+total size is 1,803,229  speedup is 301.44
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,950 bytes  received 31 bytes  11,962.00 bytes/sec
+total size is 1,803,244  speedup is 301.50
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,950 bytes  received 31 bytes  11,962.00 bytes/sec
+total size is 1,803,244  speedup is 301.50
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+scripts/settings/categories/chat.js
+
+sent 7,169 bytes  received 54 bytes  14,446.00 bytes/sec
+total size is 1,803,250  speedup is 249.65
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,950 bytes  received 31 bytes  11,962.00 bytes/sec
+total size is 1,803,250  speedup is 301.50
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,950 bytes  received 31 bytes  11,962.00 bytes/sec
+total size is 1,803,250  speedup is 301.50
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,950 bytes  received 31 bytes  11,962.00 bytes/sec
+total size is 1,803,250  speedup is 301.50
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,342  speedup is 301.56
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,342  speedup is 301.56
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+scripts/settings/categories/ping.js
+
+sent 7,037 bytes  received 54 bytes  14,182.00 bytes/sec
+total size is 1,803,347  speedup is 254.31
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,347  speedup is 301.56
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,347  speedup is 301.56
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  590.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 872 bytes  received 13 bytes  1,770.00 bytes/sec
+total size is 254,372  speedup is 287.43
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 881 bytes  received 13 bytes  1,788.00 bytes/sec
+total size is 255,086  speedup is 285.33
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 881 bytes  received 13 bytes  1,788.00 bytes/sec
+total size is 255,086  speedup is 285.33
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 890 bytes  received 13 bytes  1,806.00 bytes/sec
+total size is 255,800  speedup is 283.28
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 890 bytes  received 13 bytes  1,806.00 bytes/sec
+total size is 255,800  speedup is 283.28
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/cs_CZ.lang
+
+sent 9,162 bytes  received 36 bytes  18,396.00 bytes/sec
+total size is 256,514  speedup is 27.89
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  380.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 899 bytes  received 13 bytes  1,824.00 bytes/sec
+total size is 256,514  speedup is 281.27
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/da_DK.lang
+
+sent 7,841 bytes  received 36 bytes  15,754.00 bytes/sec
+total size is 257,228  speedup is 32.66
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 902 bytes  received 13 bytes  1,830.00 bytes/sec
+total size is 257,228  speedup is 281.12
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 902 bytes  received 13 bytes  1,830.00 bytes/sec
+total size is 257,228  speedup is 281.12
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 908 bytes  received 13 bytes  1,842.00 bytes/sec
+total size is 257,942  speedup is 280.07
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 908 bytes  received 13 bytes  1,842.00 bytes/sec
+total size is 257,942  speedup is 280.07
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 917 bytes  received 13 bytes  1,860.00 bytes/sec
+total size is 258,656  speedup is 278.12
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 917 bytes  received 13 bytes  1,860.00 bytes/sec
+total size is 258,656  speedup is 278.12
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/en_GB.lang
+
+sent 27,396 bytes  received 36 bytes  54,864.00 bytes/sec
+total size is 259,719  speedup is 9.47
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 917 bytes  received 13 bytes  1,860.00 bytes/sec
+total size is 259,719  speedup is 279.27
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 917 bytes  received 13 bytes  1,860.00 bytes/sec
+total size is 259,719  speedup is 279.27
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/en_US.lang
+
+sent 27,424 bytes  received 36 bytes  54,920.00 bytes/sec
+total size is 260,782  speedup is 9.50
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 916 bytes  received 13 bytes  1,858.00 bytes/sec
+total size is 260,782  speedup is 280.71
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/es-MX.lang.tmp
+
+sent 7,882 bytes  received 36 bytes  15,836.00 bytes/sec
+total size is 267,674  speedup is 33.81
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 923 bytes  received 13 bytes  1,872.00 bytes/sec
+total size is 261,496  speedup is 279.38
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 923 bytes  received 13 bytes  1,872.00 bytes/sec
+total size is 261,496  speedup is 279.38
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/es_ES.lang
+
+sent 9,202 bytes  received 36 bytes  18,476.00 bytes/sec
+total size is 262,210  speedup is 28.38
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 929 bytes  received 13 bytes  1,884.00 bytes/sec
+total size is 262,210  speedup is 278.35
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/fr_CA.lang
+
+sent 7,873 bytes  received 36 bytes  15,818.00 bytes/sec
+total size is 262,924  speedup is 33.24
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 934 bytes  received 13 bytes  1,894.00 bytes/sec
+total size is 262,924  speedup is 277.64
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/fr_FR.lang
+
+sent 7,881 bytes  received 36 bytes  15,834.00 bytes/sec
+total size is 263,638  speedup is 33.30
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 942 bytes  received 13 bytes  1,910.00 bytes/sec
+total size is 263,638  speedup is 276.06
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/hu_HU.lang
+
+sent 7,881 bytes  received 36 bytes  15,834.00 bytes/sec
+total size is 264,352  speedup is 33.39
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 942 bytes  received 13 bytes  1,910.00 bytes/sec
+total size is 264,352  speedup is 276.81
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/id.lang
+
+sent 7,887 bytes  received 36 bytes  15,846.00 bytes/sec
+total size is 265,066  speedup is 33.46
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 948 bytes  received 13 bytes  1,922.00 bytes/sec
+total size is 265,066  speedup is 275.82
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 948 bytes  received 13 bytes  1,922.00 bytes/sec
+total size is 265,066  speedup is 275.82
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 949 bytes  received 13 bytes  1,924.00 bytes/sec
+total size is 265,825  speedup is 276.33
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 949 bytes  received 13 bytes  641.33 bytes/sec
+total size is 265,825  speedup is 276.33
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+deleting texts/it_IT.lang.tmp
+texts/it_IT.lang
+
+sent 7,892 bytes  received 60 bytes  15,904.00 bytes/sec
+total size is 266,539  speedup is 33.52
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 953 bytes  received 13 bytes  1,932.00 bytes/sec
+total size is 266,539  speedup is 275.92
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/jp_JP.lang
+
+sent 7,898 bytes  received 36 bytes  15,868.00 bytes/sec
+total size is 267,253  speedup is 33.68
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 959 bytes  received 13 bytes  1,944.00 bytes/sec
+total size is 267,253  speedup is 274.95
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/ko_KP.lang
+
+sent 7,903 bytes  received 36 bytes  15,878.00 bytes/sec
+total size is 267,967  speedup is 33.75
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 964 bytes  received 13 bytes  1,954.00 bytes/sec
+total size is 267,967  speedup is 274.28
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/languages.json
+
+sent 1,374 bytes  received 36 bytes  2,820.00 bytes/sec
+total size is 267,967  speedup is 190.05
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 963 bytes  received 13 bytes  1,952.00 bytes/sec
+total size is 267,967  speedup is 274.56
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 963 bytes  received 13 bytes  1,952.00 bytes/sec
+total size is 267,967  speedup is 274.56
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 969 bytes  received 13 bytes  1,964.00 bytes/sec
+total size is 268,681  speedup is 273.61
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 969 bytes  received 13 bytes  1,964.00 bytes/sec
+total size is 268,681  speedup is 273.61
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 973 bytes  received 13 bytes  1,972.00 bytes/sec
+total size is 269,395  speedup is 273.22
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 973 bytes  received 13 bytes  1,972.00 bytes/sec
+total size is 269,395  speedup is 273.22
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/nn_NO.lang
+
+sent 7,918 bytes  received 36 bytes  15,908.00 bytes/sec
+total size is 270,109  speedup is 33.96
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 979 bytes  received 13 bytes  1,984.00 bytes/sec
+total size is 270,109  speedup is 272.29
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/pl_PL.lang
+
+sent 7,923 bytes  received 36 bytes  15,918.00 bytes/sec
+total size is 270,823  speedup is 34.03
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 984 bytes  received 13 bytes  1,994.00 bytes/sec
+total size is 270,823  speedup is 271.64
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 984 bytes  received 13 bytes  1,994.00 bytes/sec
+total size is 270,823  speedup is 271.64
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/pt_BR.lang
+
+sent 7,928 bytes  received 36 bytes  15,928.00 bytes/sec
+total size is 271,537  speedup is 34.10
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 989 bytes  received 13 bytes  2,004.00 bytes/sec
+total size is 271,537  speedup is 271.00
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/pt_PT.lang
+
+sent 7,928 bytes  received 36 bytes  15,928.00 bytes/sec
+total size is 272,251  speedup is 34.19
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 989 bytes  received 13 bytes  2,004.00 bytes/sec
+total size is 272,251  speedup is 271.71
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/ro_RO.lang.tmp
+
+sent 7,959 bytes  received 36 bytes  15,990.00 bytes/sec
+total size is 279,143  speedup is 34.91
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 995 bytes  received 13 bytes  2,016.00 bytes/sec
+total size is 272,965  speedup is 270.80
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  3,986.67 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 995 bytes  received 13 bytes  2,016.00 bytes/sec
+total size is 272,965  speedup is 270.80
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/ru_RU.lang
+
+sent 7,939 bytes  received 36 bytes  15,950.00 bytes/sec
+total size is 273,679  speedup is 34.32
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,000 bytes  received 13 bytes  2,026.00 bytes/sec
+total size is 273,679  speedup is 270.17
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/sk_SK.lang
+
+sent 7,940 bytes  received 36 bytes  15,952.00 bytes/sec
+total size is 274,393  speedup is 34.40
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,001 bytes  received 13 bytes  2,028.00 bytes/sec
+total size is 274,393  speedup is 270.60
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/sl_SI.lang
+
+sent 7,941 bytes  received 36 bytes  15,954.00 bytes/sec
+total size is 275,107  speedup is 34.49
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,002 bytes  received 13 bytes  2,030.00 bytes/sec
+total size is 275,107  speedup is 271.04
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/sv_SE.lang
+
+sent 7,942 bytes  received 36 bytes  15,956.00 bytes/sec
+total size is 275,821  speedup is 34.57
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,003 bytes  received 13 bytes  677.33 bytes/sec
+total size is 275,821  speedup is 271.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,003 bytes  received 13 bytes  2,032.00 bytes/sec
+total size is 275,821  speedup is 271.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/tok.lang
+
+sent 7,943 bytes  received 36 bytes  15,958.00 bytes/sec
+total size is 276,535  speedup is 34.66
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,004 bytes  received 13 bytes  2,034.00 bytes/sec
+total size is 276,535  speedup is 271.91
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,004 bytes  received 13 bytes  2,034.00 bytes/sec
+total size is 276,535  speedup is 271.91
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+texts/tr_TR.lang
+
+sent 7,944 bytes  received 36 bytes  15,960.00 bytes/sec
+total size is 277,249  speedup is 34.74
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,005 bytes  received 13 bytes  2,036.00 bytes/sec
+total size is 277,249  speedup is 272.35
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,005 bytes  received 13 bytes  2,036.00 bytes/sec
+total size is 277,249  speedup is 272.35
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,004 bytes  received 13 bytes  2,034.00 bytes/sec
+total size is 277,963  speedup is 273.32
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,004 bytes  received 13 bytes  2,034.00 bytes/sec
+total size is 277,963  speedup is 273.32
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,004 bytes  received 13 bytes  2,034.00 bytes/sec
+total size is 277,963  speedup is 273.32
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  380.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,310  speedup is 754.93
+sending incremental file list
+
+sent 659 bytes  received 18 bytes  1,354.00 bytes/sec
+total size is 70,686  speedup is 104.41
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+manifest.json
+scripts/main.js
+
+sent 429,487 bytes  received 70 bytes  859,114.00 bytes/sec
+total size is 430,278  speedup is 1.00
+sending incremental file list
+manifest.json
+ui/core-ui/screens/ashleyredstone_rsp/virtual_settings.json
+
+sent 28,752 bytes  received 68 bytes  57,640.00 bytes/sec
+total size is 71,687  speedup is 2.49
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,278  speedup is 749.61
+sending incremental file list
+
+sent 667 bytes  received 18 bytes  1,370.00 bytes/sec
+total size is 71,687  speedup is 104.65
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,278  speedup is 749.61
+sending incremental file list
+
+sent 667 bytes  received 18 bytes  1,370.00 bytes/sec
+total size is 71,687  speedup is 104.65
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,278  speedup is 749.61
+sending incremental file list
+
+sent 667 bytes  received 18 bytes  1,370.00 bytes/sec
+total size is 71,687  speedup is 104.65
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,278  speedup is 749.61
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,278  speedup is 749.61
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 554 bytes  received 20 bytes  1,148.00 bytes/sec
+total size is 430,278  speedup is 749.61
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+manifest.json
+
+sent 1,396 bytes  received 43 bytes  2,878.00 bytes/sec
+total size is 430,278  speedup is 299.01
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,278  speedup is 754.87
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,278  speedup is 754.87
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,278  speedup is 754.87
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.
+sending incremental file list
+
+sent 5,949 bytes  received 31 bytes  11,960.00 bytes/sec
+total size is 1,803,423  speedup is 301.58
+sending incremental file list
+
+sent 1,006 bytes  received 13 bytes  2,038.00 bytes/sec
+total size is 278,677  speedup is 273.48
+sending incremental file list
+
+sent 550 bytes  received 20 bytes  1,140.00 bytes/sec
+total size is 430,278  speedup is 754.87
+sending incremental file list
+
+sent 663 bytes  received 18 bytes  1,362.00 bytes/sec
+total size is 71,687  speedup is 105.27
+Deployment finished.

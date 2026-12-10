@@ -7,7 +7,7 @@ registerSettingsCategory({
         {
             id: "nodrops",
             type: "toggle",
-            title: "rsp.settings.nodrops.enabled",
+            title: "rsp.settings.gameplay.nodrops.title",
             enabledTitle: "rsp.settings.gameplay.nodrops.disable",
             disabledTitle: "rsp.settings.gameplay.nodrops.enable",
             storage: "tag",
@@ -17,7 +17,7 @@ registerSettingsCategory({
         {
             id: "burnout_torch",
             type: "toggle",
-            title: "rsp.settings.burnout_torch.enabled",
+            title: "rsp.settings.gameplay.burnout_torch.title",
             enabledTitle: "rsp.settings.gameplay.burnout_torch.disable",
             disabledTitle: "rsp.settings.gameplay.burnout_torch.enable",
             storage: "tag",
@@ -27,7 +27,7 @@ registerSettingsCategory({
         {
             id: "auto_cauldron",
             type: "toggle",
-            title: "rsp.settings.auto_cauldron.enabled",
+            title: "rsp.settings.gameplay.auto_cauldron.title",
             enabledTitle: "rsp.settings.gameplay.auto_cauldron.disable",
             disabledTitle: "rsp.settings.gameplay.auto_cauldron.enable",
             storage: "tag",
@@ -37,7 +37,7 @@ registerSettingsCategory({
         {
             id: "auto_slab",
             type: "toggle",
-            title: "rsp.settings.auto_slab.enabled",
+            title: "rsp.settings.gameplay.auto_slab.title",
             enabledTitle: "rsp.settings.gameplay.auto_slab.disable",
             disabledTitle: "rsp.settings.gameplay.auto_slab.enable",
             storage: "tag",
@@ -47,7 +47,7 @@ registerSettingsCategory({
         {
             id: "no_item_pickup",
             type: "toggle",
-            title: "rsp.settings.no_item_pickup.enabled",
+            title: "rsp.settings.gameplay.no_item_pickup.title",
             enabledTitle: "rsp.settings.gameplay.no_item_pickup.disable",
             disabledTitle: "rsp.settings.gameplay.no_item_pickup.enable",
             storage: "tag",

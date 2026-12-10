@@ -1,0 +1,127 @@
+/** @jsxImportSource @bedrock-core/ui */
+import { Container, Panel, Text, useState, useExit, type JSX } from '@bedrock-core/ui';
+import { Button, Card, Divider, theme } from '@bedrock-core/ui/ore-styled';
+import type { Player } from '@minecraft/server';
+import {i18n} from "../../i18n";
+type Label = string | {translate:string};
+interface Row { label:Label; toggle:boolean; on:boolean; editor:boolean }
+export interface Page { token:string; title:Label; rows:Row[]; prev:boolean; next:boolean; back:boolean }
+export const pages = new Map<string,Page>();
+export const listeners = new Map<string,(page:Page)=>void>();
+const pending = new Map<string,string>();
+const blank:Row={label:' ',toggle:false,on:false,editor:false};
+const initial:Page={token:'',title:{translate:'rsp.settings.title'},rows:[],prev:false,next:false,back:false};
+const {spacing}=theme.tokens;
+export default function VirtualSettings(): JSX.Element {
+    const [page,setPage]=useState<Page>(initial);
+    const [indicators, setIndicators] = useState({
+        on: "",
+        off: ""
+    });
+    const exit=useExit();
+    const send=(player:Player,choice:string)=>{
+        const current=pages.get(player.id);
+        if(!current || current.token!==page.token)return;
+        player.runCommand(`scriptevent rspui:virtualselect ${current.token}:${choice}`);
+    };
+    return <Container virtual={true} title="RSP Settings" onOpen={({ player }) => {
+        const current = pages.get(player.id);
+
+        if (!current) {
+            exit();
+            return;
+        }
+
+        const translation = i18n.forPlayer(player);
+
+        setIndicators({
+            on: "§a" + translation.display({
+                translate: "rsp.settings.state.on"
+            }),
+            off: "§c" + translation.display({
+                translate: "rsp.settings.state.off"
+            })
+        });
+
+        listeners.set(player.id, setPage);
+        setPage(current);
+
+        player.runCommand(
+            `scriptevent rspui:virtualack ${current.token}`
+        );
+    }} onClose={({player})=>{
+        const current=pages.get(player.id);
+        const choice=pending.get(player.id);
+        pending.delete(player.id);listeners.delete(player.id);pages.delete(player.id);
+        if(current)player.runCommand(choice===undefined?`scriptevent rspui:virtualclose ${current.token}`:`scriptevent rspui:virtualselect ${current.token}:${choice}`);
+    }}>
+        <Panel width={300} padding={spacing.md} gap={spacing.md} flexDirection="column" background="textures/ui/dialog_background_opaque">
+            <Card><Text width={268} maxLength={96}>
+                {page.title}
+            </Text><Divider/>
+                {[0, 1, 2, 3].map(i => {
+                    const row = page.rows[i] ?? blank;
+
+                    return (
+                        <Panel key={i} width={268} height={22}>
+                            <Button
+                                width={268}
+                                height={22}
+                                enabled={i < page.rows.length}
+                                onPress={({ player }) => {
+                                    if (!page.rows[i]) return;
+
+                                    if (row.editor) {
+                                        pending.set(player.id, String(i));
+                                        exit();
+                                    } else {
+                                        send(player, String(i));
+                                    }
+                                }}
+                            />
+
+                            <Panel
+                                position="absolute"
+                                left={8}
+                                top={2}
+                                width={252}
+                                height={18}
+                                flexDirection="row"
+                                alignItems="center"
+                                gap={4}
+                                zIndex={100}
+                            >
+                                <Text width={210} height={12} maxLength={96}>
+                                    {row.label}
+                                </Text>
+
+                                <Text
+                                    width={38}
+                                    height={12}
+                                    maxLength={32}
+                                    textAlign="right"
+                                >
+                                    {!page.rows[i]
+                                        ? " "
+                                        : row.toggle
+                                            ? row.on
+                                                ? indicators.on
+                                                : indicators.off
+                                            : "›"}
+                                </Text>
+                            </Panel>
+                        </Panel>
+                    );
+                })}
+                <Panel flexDirection="row" gap={4}>
+                    <Button width={84} enabled={page.prev} onPress={({player})=>{if(page.prev)send(player,'prev');}}><Text>‹</Text></Button>
+                    <Button width={84} enabled={page.back} onPress={({player})=>{if(page.back)send(player,'back');}}><Text width={76} textAlign="center">
+                        {{translate: 'rsp.settings.back'}}
+                    </Text></Button>
+                    <Button width={84} enabled={page.next} onPress={({player})=>{if(page.next)send(player,'next');}}><Text>›</Text></Button>
+                </Panel>
+            </Card>
+            <Button onPress={exit}><Text>{{translate:'rsp.settings.cancel'}}</Text></Button>
+        </Panel>
+    </Container>;
+}

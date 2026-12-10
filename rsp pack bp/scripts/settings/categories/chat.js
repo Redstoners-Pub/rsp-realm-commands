@@ -14,7 +14,7 @@ registerSettingsCategory({
         {
             id: "deathMessages",
             type: "toggle",
-            title: "rsp.settings.death_messages.enabled",
+            title: "rsp.settings.chat.death_messages.title",
             enabledTitle: "rsp.settings.chat.death_messages.enable",
             disabledTitle: "rsp.settings.chat.death_messages.disable",
             storage: "tag",
@@ -24,7 +24,7 @@ registerSettingsCategory({
         {
             id: "afkMessages",
             type: "toggle",
-            title: "rsp.settings.afk_messages.enabled",
+            title: "rsp.settings.chat.afk_messages.title",
             enabledTitle: "rsp.settings.chat.afk_messages.enable",
             disabledTitle: "rsp.settings.chat.afk_messages.disable",
             storage: "tag",

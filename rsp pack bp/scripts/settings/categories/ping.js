@@ -7,7 +7,7 @@ registerSettingsCategory({
         {
             id: "enabled",
             type: "toggle",
-            title: "rsp.settings.ping.enabled",
+            title: "rsp.settings.ping.toggle.title",
             enabledTitle: "rsp.settings.ping.disable",
             disabledTitle: "rsp.settings.ping.enable",
             property: "rsp:ping_enabled",

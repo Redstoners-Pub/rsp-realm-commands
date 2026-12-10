@@ -19,8 +19,8 @@ function page(player, categoryId, offset = 0, initial = false) {
     const token = String(++serial);
     const rows = selected.map(s => {
         const toggle = !!category && s.type === 'toggle';
-        const on = toggle && readSetting(player,s);
-        return {label:tr(toggle ? (on ? s.enabledTitle ?? s.title : s.disabledTitle ?? s.title) : s.title), toggle, on, editor:!!category && !toggle};
+        const on = toggle && (s.tag === "hideDeathMessages" || s.tag === "hideAfkMessages" ? !readSetting(player,s) : readSetting(player,s));
+        return {label:tr(s.title), toggle, on, editor:!!category && !toggle};
     });
     const payload = {token,title:tr(category?.title ?? 'rsp.settings.title'),rows,prev:offset>0,next:offset+SIZE<entries.length,back:!!category};
     const session = {token,categoryId:category?.id,offset,selected,prev:payload.prev,next:payload.next,ack:false};

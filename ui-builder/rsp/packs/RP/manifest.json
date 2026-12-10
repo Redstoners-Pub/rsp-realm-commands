@@ -1,0 +1,24 @@
+{
+  "format_version": 3,
+  "namespace": "ashleyredstone_rsp",
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "65158a08-c403-48ea-949a-eda8511f1939",
+    "pack_scope": "world"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b14d7fce-6cb8-4cdb-a2c5-6d3d85609318"
+    }
+  ],
+  "dependencies": [
+    {
+      "namespace": "ashleyredstone_rsp"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon"
+  }
+}

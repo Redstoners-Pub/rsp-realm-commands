@@ -1,0 +1,54 @@
+{
+	"format_version": 3,
+	"namespace": "ashleyredstone_rsp",
+	"header": {
+		"name": "pack.name",
+		"description": "pack.description",
+		"uuid": "2e21b37b-6c77-4c43-8b14-b33f0b30991e",
+		"pack_scope": "world"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "2e0a5a76-8510-4fc9-88d9-79584273a560"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "e40c991e-af81-4fc1-9026-46f231a800da",
+			"entry": "scripts/main.js"
+		}
+	],
+	"dependencies": [
+		{
+			"namespace": "ashleyredstone_rsp"
+		},
+		{
+			"uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+			"version": "1.14.0"
+		},
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.13.0-beta"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.2.0"
+		}
+	],
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "2e0a5a76-8510-4fc9-88d9-79584273a560"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "e40c991e-af81-4fc1-9026-46f231a800da",
+			"entry": "scripts/main.ts"
+		}
+	],
+	"metadata": {
+		"product_type": "addon"
+	}
+}
