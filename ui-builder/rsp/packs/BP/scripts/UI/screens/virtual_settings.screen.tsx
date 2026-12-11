@@ -4,8 +4,8 @@ import { Button, Card, Divider, theme } from '@bedrock-core/ui/ore-styled';
 import type { Player } from '@minecraft/server';
 import {i18n} from "../../i18n";
 type Label = string | {translate:string};
-interface Row { label:Label; toggle:boolean; on:boolean; editor:boolean; indicator?:string }
-export interface Page { token:string; title:Label; rows:Row[]; prev:boolean; next:boolean; back:boolean }
+interface Row { label:Label; toggle:boolean; on:boolean; editor:boolean; indicator?:string; readOnly?:boolean }
+export interface Page { screen?:string; token:string; title:Label; rows:Row[]; prev:boolean; next:boolean; back:boolean }
 export const pages = new Map<string,Page>();
 export const listeners = new Map<string,(page:Page)=>void>();
 const pending = new Map<string,string>();

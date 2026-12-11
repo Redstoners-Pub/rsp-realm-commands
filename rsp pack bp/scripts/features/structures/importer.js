@@ -15,7 +15,7 @@ import {
     HttpHeader
 } from "@minecraft/server-net";
 
-import "./command.js";
+
 
 const API = "http://127.0.0.1:3000";
 const POLL_TICKS = 40;
@@ -34,9 +34,13 @@ function nextTick() {
     return new Promise(resolve => system.run(resolve));
 }
 
+/**
+ * @param {string} url
+ * @param {HttpRequestMethod} [method]
+ */
 function requestJson(
     url,
-    method = HttpRequestMethod.GET
+    method = HttpRequestMethod.Get
 ) {
     const request = new HttpRequest(url);
 

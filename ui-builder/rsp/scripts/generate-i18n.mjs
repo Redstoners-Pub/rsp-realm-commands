@@ -56,3 +56,7 @@ await writeFile(
 );
 
 console.log("[i18n] Translation data generated.");
+const guideOutput = resolve(root, "../../rsp pack bp/scripts/features/guide/generated_translations.js");
+const guideTranslations = Object.fromEntries(Object.entries(translations).map(([locale, entries]) => [locale, Object.fromEntries(Object.entries(entries).filter(([key]) => key.startsWith("rsp.guide.")))]));
+await mkdir(dirname(guideOutput), {recursive:true});
+await writeFile(guideOutput, "// Generated from translations/texts. Do not edit.\nexport const translations = " + JSON.stringify(guideTranslations, null, 4) + ";\n", "utf8");

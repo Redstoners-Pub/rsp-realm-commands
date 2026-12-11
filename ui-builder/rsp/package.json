@@ -1,6 +1,6 @@
 {
 	"name": "rsp",
-	"version": "1.7.3",
+	"version": "1.7.8",
 	"main": "main.js",
 	"scripts": {
 		"generate:i18n": "node scripts/generate-i18n.mjs",

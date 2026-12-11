@@ -9,10 +9,8 @@ import { ModalFormData } from '@minecraft/server-ui';
 import { getUiTheme, setUiTheme } from '../ui/theme.js';
 import { getTranslationPreferences } from '../features/chat/translation.js';
 import { languages, name } from './categories/translation.js';
-const sessions = new Map();
+import { openOreMenu } from "../ui/ore_navigation.js";
 const pingEditors = new Map();
-const SIZE = 4;
-let serial = 0;
 const tr = translate => ({ translate });
 const editors = {stringList:openStringList, dropdown:openDropdown, slider:openSlider, text:openText};
 // Each view supplies fresh rows and actions; the stack retains parent pagination.
@@ -77,59 +75,10 @@ function build(player, view) {
         return row(tr(s.title),{edit:back=>s.type==='action'?s.open(player,back):editors[s.type]?.(player,s,back)},{editor:true});
     })];
 }
-function page(player, stack, initial=false) {
-    const view=stack[stack.length-1];
-    const [title,entries]=build(player,view);
-    const offset=Math.max(0,Math.min(view.offset??0,Math.floor(Math.max(0,entries.length-1)/SIZE)*SIZE));
-    stack=[...stack.slice(0,-1),{...view,offset}];
-    const selected=entries.slice(offset,offset+SIZE),token=String(++serial);
-    const rows=selected.map(({action,label,toggle=false,on=false,editor=false,indicator})=>({label,toggle,on,editor,indicator}));
-    const payload={token,title,rows,prev:offset>0,next:offset+SIZE<entries.length,back:stack.length>1};
-    const session={token,stack,selected,prev:payload.prev,next:payload.next,ack:false};
-    sessions.set(player.id,session);
-    player.runCommand('scriptevent rspui:virtualpage '+encodeURIComponent(JSON.stringify(payload)));
-    if(initial)system.runTimeout(()=>{if(sessions.get(player.id)===session && !session.ack){sessions.delete(player.id);showModernSettings(player);}},40);
-}
 export function openOreSettings(player, categoryId, offset=0) {
-    try { page(player,categoryId?[{kind:"root",offset:0},{kind:"category",categoryId,offset}]:[{kind:"root",offset}],true); } catch(error){sessions.delete(player.id);console.warn(`[Ore settings] ${error}`);showModernSettings(player);}
+    openOreMenu(player,{screen:'settings',build,fallback:showModernSettings},categoryId?[{kind:'root',offset:0},{kind:'category',categoryId,offset}]:[{kind:'root',offset}]);
 }
-world.afterEvents.playerLeave.subscribe(({playerId})=>{sessions.delete(playerId);pingEditors.delete(playerId);});
-system.afterEvents.scriptEventReceive.subscribe(({id,sourceEntity:player,message})=>{
-    if(!(player instanceof Player) || !['rspui:virtualselect','rspui:virtualack','rspui:virtualclose'].includes(id))return;
-    const [token,choice] = message.split(':');
-    const s = sessions.get(player.id);
-    if(!s || s.token!==token)return;
-    if(id==='rspui:virtualack'){s.ack=true;return;}
-    if(id==='rspui:virtualclose'){sessions.delete(player.id);return;}
-    if(!s.ack)return;
-    try {
-        const stack=s.stack, view=stack[stack.length-1];
-        if(choice==='prev' && s.prev)return page(player,[...stack.slice(0,-1),{...view,offset:view.offset-SIZE}]);
-        if(choice==='next' && s.next)return page(player,[...stack.slice(0,-1),{...view,offset:view.offset+SIZE}]);
-        if(choice==='back' && stack.length>1)return page(player,stack.slice(0,-1));
-        if(!/^[0-3]$/.test(choice))return;
-        const entry=s.selected[Number(choice)];
-        if(!entry)return;
-        const action=entry.action;
-        if(action.view)return page(player,[...stack,{...action.view,offset:0}]);
-        if(entry.editor){
-            sessions.delete(player.id);
-            const back=()=>page(player,stack,true);
-            system.runTimeout(()=>{
-                if(!player.isValid)return;
-                try {
-                    if(action.edit)Promise.resolve(action.edit(back)).catch(error=>{console.warn(`[Ore editor] ${error}`);back();});
-                    else if(action.run()?.modern)showModernSettings(player);
-                }catch(error){console.warn(`[Ore editor] ${error}`);back();}
-            },5);
-            return;
-        }
-        const result=action.run?.();
-        if(result?.view)return page(player,[...stack,{...result.view,offset:0}]);
-        if(result?.back && stack.length>1)return page(player,stack.slice(0,-1));
-        return page(player,stack);
-    }catch(error){console.warn(`[Ore settings] ${error}`);}
-});
+world.afterEvents.playerLeave.subscribe(({playerId})=>pingEditors.delete(playerId));
 
 // The UI pack owns the compiled modal; the settings pack owns persistence.
 system.afterEvents.scriptEventReceive.subscribe(({id,sourceEntity:player,message})=>{

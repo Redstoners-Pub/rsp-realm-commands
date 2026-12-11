@@ -1,3 +1,4 @@
+import { handleStructuresCommand } from "./commands/structures.js";
 import { CommandPermissionLevel, CustomCommandParamType, system } from "@minecraft/server";
 import { handlePlaceCommand } from "./commands/place.js";
 import { handleBackCommand } from "./commands/back.js";
@@ -19,6 +20,7 @@ import {handleGuideCommand} from "./commands/guide";
 
 system.beforeEvents.startup.subscribe((event) => {
     const registry = event.customCommandRegistry;
+    registry.registerCommand({name:"rsp:structures",description:"Browse and manage world structures",permissionLevel:CommandPermissionLevel.Any,cheatsRequired:false},handleStructuresCommand);
     registry.registerEnum("rsp:plot_mode", ["claim", "auto", "visit", "home", "list", "info", "admin", "trust", "add", "deny", "remove", "kick", "setowner", "flag", "clear", "confirm", "merge", "unlink"]);
     registry.registerEnum("rsp:short_mode", ["c", "auto", "v", "h", "l", "i", "a", "t", "add", "d", "r", "k", "setowner", "flag", "clear", "confirm", "merge", "unlink"]);
     registry.registerEnum("rsp:admin_action", ["set", "remove"]);

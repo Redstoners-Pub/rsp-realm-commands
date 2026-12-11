@@ -34,3 +34,4 @@ import "./features/plots/plot protection/entity_protection.js";
 import "./features/guide/categories/general.js";
 
 import "./settings/ore_bridge.js";
+import "./features/structures/importer.js";
