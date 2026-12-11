@@ -4,7 +4,7 @@ import { Button, Card, Divider, theme } from '@bedrock-core/ui/ore-styled';
 import type { Player } from '@minecraft/server';
 import {i18n} from "../../i18n";
 type Label = string | {translate:string};
-interface Row { label:Label; toggle:boolean; on:boolean; editor:boolean }
+interface Row { label:Label; toggle:boolean; on:boolean; editor:boolean; indicator?:string }
 export interface Page { token:string; title:Label; rows:Row[]; prev:boolean; next:boolean; back:boolean }
 export const pages = new Map<string,Page>();
 export const listeners = new Map<string,(page:Page)=>void>();
@@ -107,7 +107,7 @@ export default function VirtualSettings(): JSX.Element {
                                             ? row.on
                                                 ? indicators.on
                                                 : indicators.off
-                                            : "›"}
+                                            : (row.indicator ?? "›")}
                                 </Text>
                             </Panel>
                         </Panel>

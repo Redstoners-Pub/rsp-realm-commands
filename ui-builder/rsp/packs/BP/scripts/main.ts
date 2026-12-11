@@ -2,6 +2,7 @@ import { render } from '@bedrock-core/ui';
 import { system, Player, world } from '@minecraft/server';
 import VirtualSettings, { pages, listeners, type Page } from './UI/screens/virtual_settings.screen';
 import "./i18n";
+import "./UI/ping_editor";
 system.afterEvents.scriptEventReceive.subscribe(({id,sourceEntity,message})=>{
     if(id!=='rspui:virtualpage'||!(sourceEntity instanceof Player))return;
     const player=sourceEntity;

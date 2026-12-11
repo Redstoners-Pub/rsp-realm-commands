@@ -431,7 +431,6 @@ rsp.settings.appearance.title=Appearance
 rsp.settings.appearance.theme=UI Style
 rsp.settings.appearance.modern=Modern
 rsp.settings.appearance.ore=Ore
-
 rsp.settings.ping.toggle.title=Pings
 rsp.settings.gameplay.nodrops.title=Prevent Item Drops
 rsp.settings.gameplay.burnout_torch.title=Remove Burnt-out Torches
@@ -444,3 +443,9 @@ rsp.settings.translation.enabled.title=Chat Translation
 rsp.settings.translation.show_original.title=Show Original Message
 rsp.settings.state.on=ON
 rsp.settings.state.off=OFF
+rsp.settings.ping.entries=%s terms
+rsp.settings.ping.add=Add Term
+rsp.settings.ping.remove=Remove Term
+rsp.settings.ping.phrase=Word or Phrase
+rsp.settings.ping.placeholder=Enter a word or phrase
+rsp.settings.ping.empty=No ping terms

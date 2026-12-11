@@ -32,7 +32,9 @@ for (const file of await readdir(source)) {
         const key = line.slice(0, separator).trim();
         const value = line.slice(separator + 1).split("\t#")[0];
 
-        entries[key] = value;
+        if (value.trim() !== "") {
+            entries[key] = value;
+        }
     }
 
     translations[locale] = entries;
