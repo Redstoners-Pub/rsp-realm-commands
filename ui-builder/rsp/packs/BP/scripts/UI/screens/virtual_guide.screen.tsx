@@ -5,7 +5,7 @@ import type { Player } from '@minecraft/server';
 import {i18n} from "../../i18n";
 type Label = string | {translate:string};
 interface Row { label:Label; toggle:boolean; on:boolean; editor:boolean; indicator?:string; readOnly?:boolean }
-export interface Page { subtitle?:string[]; screen?:string; token:string; title:Label; rows:Row[]; prev:boolean; next:boolean; back:boolean }
+export interface Page { pageNumber?:number; pageCount?:number; subtitle?:string[]; screen?:string; token:string; title:Label; rows:Row[]; prev:boolean; next:boolean; back:boolean }
 import { pages, listeners } from "./virtual_settings.screen";
 const pending = new Map<string,string>();
 const blank:Row={label:' ',toggle:false,on:false,editor:false};
@@ -55,9 +55,9 @@ export default function VirtualGuide(): JSX.Element {
         if(current)player.runCommand(choice===undefined?`scriptevent rspui:virtualclose ${current.token}`:`scriptevent rspui:virtualselect ${current.token}:${choice}`);
     }}>
         <Panel width={300} padding={spacing.md} gap={spacing.md} flexDirection="column" background="textures/ui/dialog_background_opaque">
-            <Card><Text width={268} maxLength={96}>
+            <Card><Panel width={268} height={14} flexDirection="row" alignItems="center" gap={4}><Text width={196} height={14} maxLength={96}>
                 {page.title}
-            </Text><Divider/>
+            </Text><Text width={68} height={14} scale={0.75} textAlign="right" maxLength={32}>{(page.pageCount ?? 1) > 1 ? `${page.pageNumber ?? 1} / ${page.pageCount}` : " "}</Text></Panel><Divider/>
                 <Panel width={268} height={22} flexDirection="column" gap={0}>
                     {[0,1].map(i=><Text key={i} width={268} height={11} scale={0.7} maxLength={128}>{page.subtitle?.[i] ?? ' '}</Text>)}
                 </Panel>
@@ -116,11 +116,11 @@ export default function VirtualGuide(): JSX.Element {
                     );
                 })}
                 <Panel flexDirection="row" gap={4}>
-                    <Button width={84} enabled={page.prev} onPress={({player})=>{if(page.prev)send(player,'prev');}}><Text>‹</Text></Button>
-                    <Button width={84} enabled={page.back} onPress={({player})=>{if(page.back)send(player,'back');}}><Text width={76} textAlign="center">
+                    <Button width={87} enabled={page.prev} onPress={({player})=>{if(page.prev)send(player,'prev');}}><Text>‹</Text></Button>
+                    <Button width={86} enabled={page.back} onPress={({player})=>{if(page.back)send(player,'back');}}><Text width={76} textAlign="center">
                         {{translate: 'rsp.guide.back'}}
                     </Text></Button>
-                    <Button width={84} enabled={page.next} onPress={({player})=>{if(page.next)send(player,'next');}}><Text>›</Text></Button>
+                    <Button width={87} enabled={page.next} onPress={({player})=>{if(page.next)send(player,'next');}}><Text>›</Text></Button>
                 </Panel>
             </Card>
             <Button onPress={exit}><Text>{{translate:'rsp.guide.close'}}</Text></Button>

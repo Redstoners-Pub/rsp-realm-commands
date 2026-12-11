@@ -16,7 +16,7 @@ function page(player, stack, initial=false, config) {
     stack=[...stack.slice(0,-1),{...view,offset}];
     const selected=entries.slice(offset,offset+size),token=String(++serial);
     const rows=selected.map(({action,label,toggle=false,on=false,editor=false,indicator,readOnly=false})=>({label,toggle,on,editor:editor || !!(action?.view && screenFor(config,action.view)!==screenFor(config,view)),indicator,readOnly}));
-    const payload={token,title,rows: view.kind==='article' && screenFor(config,view)==='guide_article' ? rows.map(({label})=>({label})) : rows,subtitle,screen:screenFor(config,view),prev:offset>0,next:offset+size<entries.length,back:stack.length>1};
+    const payload={pageNumber:Math.floor(offset/size)+1,pageCount:Math.max(1,Math.ceil(entries.length/size)),token,title,rows: view.kind==='article' && screenFor(config,view)==='guide_article' ? rows.map(({label})=>({label})) : rows,subtitle,screen:screenFor(config,view),prev:offset>0,next:offset+size<entries.length,back:stack.length>1};
     const session={token,stack,config,selected,prev:payload.prev,next:payload.next,ack:false};
     sessions.set(player.id,session);
     player.runCommand('scriptevent rspui:virtualpage '+encodeURIComponent(JSON.stringify(payload)));
